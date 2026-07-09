@@ -1,0 +1,599 @@
+patch,trait,breakpoints,members
+1,Assassin,3;6,Akali;Evelynn;Kaisa;Katarina;Khazix;Pyke;Rengar;Zed
+1,Blademaster,3,Aatrox;Camille;Draven;Fiora;Gangplank;Shen;Yasuo
+1,Brawler,2;4,Blitzcrank;Chogath;RekSai;Vi;Volibear;Warwick
+1,Demon,3,Aatrox;Brand;Elise;Evelynn;Morgana;Swain;Varus
+1,Dragon,,AurelionSol;Pantheon;Shyvana
+1,Elementalist,,Anivia;Brand;Kennen;Lissandra
+1,Exile,,Yasuo
+1,Glacial,2,Anivia;Ashe;Braum;Lissandra;Sejuani;Volibear
+1,Guardian,2;4,Braum;Leona;Pantheon
+1,Gunslinger,2;4,Gangplank;Graves;Jinx;Lucian;MissFortune;Tristana
+1,Hextech,2;4,Camille;Jayce;Jinx;Vi
+1,Imperial,2,Darius;Draven;Katarina;Swain
+1,Knight,,Darius;Garen;Kayle;Mordekaiser;Poppy;Sejuani
+1,Ninja,3,Akali;Kennen;Shen;Zed
+1,Noble,,Fiora;Garen;Kayle;Leona;Lucian;Vayne
+1,Phantom,,Karthus;Kindred;Mordekaiser
+1,Pirate,3,Gangplank;Graves;MissFortune;Pyke;TwistedFate
+1,Ranger,3,Ashe;Kaisa;Kindred;Varus;Vayne
+1,Robot,1,Blitzcrank
+1,Shapeshifter,3,Elise;Gnar;Jayce;Nidalee;Shyvana;Swain
+1,Sorcerer,3;6,Ahri;AurelionSol;Karthus;Kassadin;Lulu;Morgana;TwistedFate;Veigar
+1,Void,3,Chogath;Kaisa;Kassadin;Khazix;RekSai
+1,Wild,3,Ahri;Gnar;Nidalee;Rengar;Warwick
+1,Yordle,3,Gnar;Kennen;Lulu;Poppy;Tristana;Veigar
+2,Alchemist,,Singed
+2,Assassin,,Diana;Khazix;Leblanc;Nocturne;Qiyana;Zed
+2,Avatar,,Lux
+2,Berserker,,DrMundo;Jax;Olaf;Renekton;Sion;Volibear
+2,Blademaster,,Aatrox;MasterYi;Sivir;Yasuo
+2,Crystal,,Ashe;Lux;Skarner;Taric
+2,Desert,,Azir;Khazix;Renekton;Sivir
+2,Druid,,Ivern;Maokai;Neeko
+2,Electric,,Lux;Ornn;Volibear;Zed
+2,Forest,,Ivern;Leblanc;Lux;Maokai;Neeko
+2,Glacial,,Braum;Ezreal;Lux;Olaf;Volibear;Warwick
+2,Inferno,,Amumu;Annie;Brand;Diana;Kindred;Lux;Qiyana;Varus;Zyra
+2,Light,,Aatrox;Jax;Lucian;Lux;Nasus;Soraka;Vayne;Yorick
+2,Lunar,,Karma;Leona
+2,Mage,,Brand;Leblanc;Syndra;Taliyah;Veigar;Vladimir
+2,Mountain,,Malphite;Qiyana;Taliyah
+2,Mystic,,Janna;Karma;MasterYi;Nami;Soraka
+2,Ocean,,Lux;Nami;Nautilus;Qiyana;Syndra;Thresh;Vladimir
+2,Poison,,DrMundo;KogMaw;Singed;Twitch
+2,Predator,,KogMaw;RekSai;Skarner;Warwick
+2,Ranger,,Ashe;Ezreal;Kindred;Twitch;Varus;Vayne
+2,Shadow,,Kindred;Lux;Malzahar;MasterYi;Senna;Sion;Veigar
+2,Soulbound,,Lucian;Senna
+2,Steel,,Lux;Nocturne;RekSai
+2,Summoner,,Annie;Azir;Malzahar;Yorick;Zed;Zyra
+2,Warden,,Amumu;Braum;Leona;Malphite;Nasus;Nautilus;Ornn;Taric;Thresh
+2,Wind,,Janna;Lux;Qiyana;Yasuo
+3,Blademaster,3;6;9,Fiora;Irelia;Kayle;MasterYi;Shen;Xayah;Yasuo
+3,Blaster,2;4,Ezreal;Graves;Jinx;Lucian;MissFortune
+3,Brawler,2;4,Blitzcrank;Chogath;Malphite;Vi
+3,Celestial,2;4;6,Ashe;Kassadin;Lulu;Rakan;Xayah;XinZhao
+3,Chrono,2;4;6;8,Blitzcrank;Caitlyn;Ezreal;MonkeyKing;Shen;Thresh;TwistedFate
+3,Cybernetic,3;6,Ekko;Fiora;Irelia;Leona;Lucian;Vi
+3,Dark Star,2;4;6;8,JarvanIV;Jhin;Karma;Lux;Mordekaiser;Shaco;Xerath
+3,Demolitionist,2,Gangplank;Rumble;Ziggs
+3,Infiltrator,2;4;6,Ekko;Fizz;Kaisa;KhaZix;Shaco
+3,Mana Reaver,2,Darius;Irelia;Kassadin;Thresh
+3,Mech Pilot,3,Annie;Fizz;Rumble
+3,Mercenary,1,Gangplank;MissFortune
+3,Mystic,2;4,Karma;Lulu;Sona;Soraka
+3,Protector,2;4;6,JarvanIV;Neeko;Rakan;XinZhao
+3,Rebel,3;6;9,AurelionSol;Jinx;Malphite;MasterYi;Sona;Yasuo;Ziggs
+3,Sniper,2;4,Ashe;Caitlyn;Jhin
+3,Sorcerer,2;4;6,Ahri;Annie;Lux;Syndra;TwistedFate;Velkoz;Xerath;Zoe
+3,Space Pirate,2;4,Darius;Gangplank;Graves;Jayce
+3,Star Guardian,3;6;9,Ahri;Neeko;Poppy;Soraka;Syndra;Zoe
+3,Starship,1,AurelionSol
+3,Valkyrie,2,Kaisa;Kayle;MissFortune
+3,Vanguard,2;4;6,Jayce;Leona;MonkeyKing;Mordekaiser;Poppy
+3,Void,3,Chogath;KhaZix;Velkoz
+4,Adept,2;3;4,Irelia;Shen;Yone
+4,Assassin,2;4;6,Akali;Diana;Katarina;Pyke;Talon
+4,Brawler,2;4;6;8,Maokai;Nunu;Sett;Sylas;TahmKench;Vi;Warwick
+4,Cultist,3;6;9;11,Aatrox;Elise;Evelynn;Jhin;Kalista;Pyke;TwistedFate;Zilean
+4,Dazzler,2;4,Ezreal;Lissandra;Lux;Morgana
+4,Divine,2;4;6;8,Irelia;Jax;LeeSin;Lux;MonkeyKing;Warwick
+4,Duelist,2;4;6;8,Fiora;Jax;Kalista;LeeSin;XinZhao;Yasuo
+4,Dusk,2;4;6,Cassiopeia;Lillia;Riven;Thresh;Vayne
+4,Elderwood,3;6;9,Ashe;Ezreal;Hecarim;Lulu;Maokai;Nunu;Veigar
+4,Emperor,1,Azir
+4,Enlightened,2;4;6;8,Fiora;Irelia;Janna;Morgana;Nami;Talon
+4,Exile,1;2,Yasuo;Yone
+4,Fortune,3;6;10,Annie;Jinx;Katarina;Sejuani;TahmKench
+4,Hunter,2;3;4;5,Aphelios;Ashe;Kindred;Warwick
+4,Keeper,2;4;6;8,Azir;Elise;JarvanIV;Kennen;Riven
+4,Mage,3;5;7;10,Ahri;Annie;Lillia;Lulu;Nami;TwistedFate;Veigar
+4,Moonlight,3;5,Aphelios;Diana;Lissandra;Sylas
+4,Mystic,2;3;4;5,Cassiopeia;Janna;Shen;Yuumi;Zilean
+4,Ninja,1;4,Akali;Kennen;Shen;Zed
+4,Shade,2;3;4,Evelynn;Kayn;Zed
+4,Sharpshooter,2;4;6,Jhin;Jinx;Nidalee;Teemo;Vayne
+4,Spirit,2;4;6,Ahri;Kindred;Teemo;Yuumi
+4,The Boss,1,Sett
+4,Tormented,1,Kayn
+4,Vanguard,2;4;6;8,Aatrox;Garen;Hecarim;MonkeyKing;Sejuani;Thresh
+4,Warlord,3;6;9;11,Azir;Garen;JarvanIV;Katarina;Nidalee;Vi;XinZhao
+5,Abomination,3;4;5,Brand;Kalista;Nunu;Ryze
+5,Assassin,2;4;6,Diana;Katarina;Khazix;Leblanc;Nocturne;Viego
+5,Brawler,2;4;6,Gragas;Nunu;Sett;Volibear;Warwick
+5,Caretaker,1,Heimerdinger
+5,Cavalier,2;3;4,Hecarim;Kled;Rell;Sejuani
+5,Coven,,Leblanc;Lissandra;Morgana
+5,Cruel,1,Teemo
+5,Dawnbringer,2;4;6;8,Garen;Gragas;Karma;Khazix;Nidalee;Riven;Soraka
+5,Draconic,3;5,Ashe;Heimerdinger;Sett;Udyr;Zyra
+5,Dragonslayer,,Diana;Mordekaiser;Pantheon;Trundle
+5,Eternal,,Kindred
+5,Forgotten,2;4;6;8,Draven;Hecarim;Katarina;Ryze;Thresh;Vayne;Viego;Viktor;Warwick
+5,God King,1,Darius;Garen
+5,Hellion,2;4;6;8,Kennen;Kled;Lulu;Poppy;Teemo;Ziggs
+5,Invoker,2;4,Ivern;Karma;Syndra;Teemo
+5,Ironclad,2;3;4,Jax;Nautilus;Rell
+5,Knight,2;4;6,Darius;Garen;Leona;Nautilus;Poppy;Taric;Thresh
+5,Legionnaire,2;4;6;8,Aatrox;Draven;Kalista;Kayle;Mordekaiser;Riven;Yasuo
+5,Mystic,2;3;4;5,Kindred;Lulu;Lux;Morgana;Ryze
+5,Nightbringer,2;4;6;8,Aphelios;Darius;Diana;LeeSin;Morgana;Sejuani;Vladimir;Yasuo
+5,Ranger,2;4;6,Aphelios;Ashe;Kindred;Varus;Vayne
+5,Redeemed,3;6;9,Aatrox;Kayle;Leona;Lux;Rell;Syndra;Varus;Velkoz
+5,Renewer,2;4;6,Heimerdinger;Ivern;Lissandra;Soraka;Vladimir
+5,Revenant,2;3;4;5,Ivern;Nocturne;Volibear
+5,Skirmisher,3;6;9,Jax;Kennen;LeeSin;Nidalee;Pantheon;Trundle;Udyr;Viego
+5,Spellweaver,2;4;6,Brand;Velkoz;Viktor;Ziggs;Zyra
+5,Verdant,,Ashe;Kayle;Taric
+6,Academy,,Garen;Graves;Katarina;Leona;Lux;Yone;Yuumi
+6,Arcanist,,Lux;Malzahar;Swain;TwistedFate;Vex;Viktor;Ziggs
+6,Assassin,,Akali;Ekko;Katarina;Shaco;Talon;Twitch
+6,Bodyguard,,Blitzcrank;Braum;Darius;Galio;Leona;Poppy
+6,Bruiser,,ChoGath;DrMundo;Illaoi;TahmKench;Trundle;Vi;Zac
+6,Challenger,,Camille;Fiora;KaiSa;Quinn;Samira;Warwick;Yone
+6,Chemtech,,DrMundo;Lissandra;Singed;Twitch;Urgot;Viktor;Warwick;Zac
+6,Clockwork,,Camille;Jhin;Orianna;Zilean
+6,Colossus,,ChoGath;Galio;Sion
+6,Cuddly,,Yuumi
+6,Enchanter,,Janna;Lulu;Orianna;Taric
+6,Enforcer,,Caitlyn;Fiora;Jayce;Vi
+6,Glutton,,TahmKench
+6,Imperial,,Samira;Sion;Swain;Talon
+6,Innovator,,Ezreal;Heimerdinger;Jayce;Seraphine;Singed;Zilean
+6,Mercenary,,Gangplank;Illaoi;MissFortune;Quinn;TahmKench
+6,Mutant,,ChoGath;DrMundo;KaiSa;Kassadin;KogMaw;Malzahar
+6,Protector,,Blitzcrank;Garen;Kassadin;Sion
+6,Scholar,,Heimerdinger;Janna;Lissandra;Yuumi;Zyra
+6,Scrap,,Blitzcrank;Ekko;Ezreal;Janna;Jinx;Trundle;Ziggs
+6,Sister,,Jinx;Vi
+6,Sniper,,Caitlyn;Jhin;KogMaw;MissFortune;Tristana
+6,Socialite,,Galio;Seraphine;Taric
+6,Syndicate,,Akali;Braum;Darius;Shaco;TwistedFate;Zyra
+6,Transformer,,Jayce
+6,Twinshot,,Gangplank;Graves;Jinx;KogMaw;Urgot
+6,Yordle,,Heimerdinger;Lulu;Poppy;Tristana;Vex;Ziggs
+6,Yordle Lord,,Veigar
+7,Assassin,2;4;6,Diana;Kayn;Pyke;Qiyana;Talon
+7,Astral,3;5;8,AurelionSol;Illaoi;Nami;Nidalee;Skarner;Varus;Vladimir
+7,Bard,1,Bard
+7,Bruiser,2;4;6;8,Illaoi;Olaf;Ornn;Shen;Skarner;Syfen;Sylas;TahmKench
+7,Cannoneer,2;4;6,Corki;Jinx;Senna;Tristana
+7,Cavalier,2;3;4;5;6,Hecarim;Lillia;Nunu;Sejuani
+7,Dragonmancer,2;4;6;9,Ashe;Karma;LeeSin;Sett;Swain;Volibear;Yasuo
+7,Dragons,,AoShin;AurelionSol;Daeja;Idas;ShiOhYu;Shyvana;Syfen
+7,Evoker,2;3;4,Anivia;AurelionSol;Lulu;Sona
+7,Guardian,2;4;6;8,Braum;Idas;Leona;Taric;Thresh
+7,Guild,1;2;3;4;5;6;7;8,Bard;Ryze;Sejuani;Talon;Twitch
+7,Jade,3;5;7;11,Anivia;Ashe;Gnar;Karma;Neeko;ShiOhYu;Soraka;Taric
+7,Legend,,Anivia;Ornn;Volibear
+7,Mage,3;5;7;9,Heimerdinger;Lillia;Nami;Ryze;Sylas;Vladimir;Zoe
+7,Mirage,2;4;6;8,Daeja;Leona;Nunu;Yasuo;Yone
+7,Mystic,2;3;4;5,Bard;Lulu;Nami;ShiOhYu
+7,Ragewing,2;4;6;8,Hecarim;Kayn;Senna;Sett;Shen;Shyvana;Swain;Xayah
+7,Revel,,Corki;Jinx;Sona;TahmKench
+7,Scalescorn,2;4;6,Braum;Diana;Lillia;Olaf
+7,Shapeshifter,2;4,Elise;Gnar;Neeko;Nidalee;Shyvana;Swain
+7,Shimmerscale,3;5;7;9;10,Aatrox;Idas;Kayn;Volibear;Zoe
+7,Spell Thief,1,Zoe
+7,Starcaller,1,Soraka
+7,Swiftshot,2;3;4;5,Ashe;Ezreal;Twitch;Varus;Xayah
+7,Tempest,2;4;6;8;10,AoShin;Ezreal;LeeSin;Ornn;Qiyana
+7,Trainer,,Heimerdinger;Lulu;Tristana
+7,Warrior,2;4;6,Aatrox;Olaf;Shen;Yasuo;Yone
+7,Whispers,2;4;6,Elise;Pyke;Syfen;Sylas;Thresh
+8,ADMIN,,Blitzcrank;Camille;Leblanc;Soraka
+8,Ace,,Draven;MissFortune;Mordekaiser;Samira
+8,Aegis,,Alistar;Ekko;Leona;Vi
+8,Anima Squad,,Jinx;MissFortune;Nasus;Riven;Sylas;Vayne
+8,Arsenal,,Aphelios
+8,Brawler,,Blitzcrank;Jax;LeeSin;Renekton;Riven;Sejuani;Vi
+8,Civilian,,Galio;Janna;Sivir
+8,Corrupted,,Fiddlesticks
+8,Defender,,MonkeyKing;Poppy;Rell;Riven;Sett
+8,Duelist,,Fiora;Gangplank;Kayle;Nilah;Vayne;Yasuo;Zed
+8,Forecaster,,Janna
+8,Gadgeteen,,Annie;Lulu;Nunu;Poppy;Zoe
+8,Hacker,,Leblanc;Zed;Zoe
+8,Heart,,LeeSin;Lulu;Sona;Soraka;Syndra;Yuumi
+8,Laser Corps,,Ashe;Mordekaiser;Renekton;Sejuani;Senna;Yasuo;Zed
+8,Mascot,,Alistar;Galio;Malphite;Nasus;Nunu;Yuumi
+8,Mecha PRIME,,Draven;Jax;Leona;MonkeyKing;Sett
+8,Ox Force,,Alistar;Annie;Aphelios;Fiora;Talon;Viego
+8,Prankster,,Ekko;Jinx;Zoe
+8,Recon,,Ashe;Ezreal;Kaisa;Vayne
+8,Renegade,,Camille;Leona;Sylas;Talon;Viego
+8,Spellslinger,,Annie;Janna;Leblanc;Lux;Sona;Taliyah
+8,Star Guardian,,Ekko;Kaisa;Lux;Nilah;Rell;Syndra;Taliyah;Yuumi
+8,Supers,,Gangplank;LeeSin;Malphite
+8,Sureshot,,Aphelios;Samira;Senna;Sivir
+8,Threat,,AurelionSol;BelVeth;Chogath;Fiddlesticks;Rammus;Urgot;Velkoz;Zac
+8,Underground,,Ezreal;Kayle;Samira;Sona;Vi
+9,Bastion,,KSante;Kassadin;Maokai;Poppy;Shen;Taric
+9,Bruiser,,Chogath;RekSai;Renekton;Sejuani;Sion;Vi
+9,Challenger,,Irelia;Kaisa;Kalista;Samira;Warwick;Yasuo
+9,Darkin,,Aatrox
+9,Deadeye,,Akshan;Aphelios;Ashe;Jhin;Urgot
+9,Demacia,,Galio;Garen;JarvanIV;Kayle;Lux;Poppy;Sona
+9,Empress,,Belveth
+9,Freljord,,Ashe;Lissandra;Sejuani
+9,Gunner,,Jayce;Jinx;Senna;Tristana;Zeri
+9,Invoker,,Cassiopeia;Galio;Karma;Lissandra;Ryze;RyzeBandleCity;RyzeDemacia;RyzeFreljord;RyzeIonia;RyzeNoxus;RyzePiltover;RyzeShadowIsles;RyzeShurima;RyzeTargon;RyzeZaun;Shen;Soraka
+9,Ionia,,Ahri;Irelia;Jhin;Karma;Sett;Shen;Yasuo;Zed
+9,Juggernaut,,Aatrox;Darius;Garen;Nasus;Sett;Warwick
+9,Multicaster,,Sona;Taliyah;Teemo;Velkoz
+9,Noxus,,Cassiopeia;Darius;Katarina;Kled;Samira;Sion;Swain
+9,Piltover,,Ekko;Heimerdinger;Jayce;Orianna;Vi
+9,Redeemer,,Senna
+9,Rogue,,Ekko;Katarina;Viego;Zed
+9,Shadow Isles,,Gwen;Kalista;Maokai;Senna;Viego
+9,Shurima,,Akshan;Azir;Cassiopeia;KSante;Nasus;Renekton;Taliyah
+9,Slayer,,Aatrox;Gwen;Kayle;Kled;Zed
+9,Sorcerer,,Ahri;Lux;Malzahar;Orianna;Swain;Taric;Velkoz
+9,Strategist,,Azir;JarvanIV;Swain;Teemo
+9,Targon,,Aphelios;Soraka;Taric
+9,Technogenius,,Heimerdinger
+9,Void,,Belveth;Chogath;Kaisa;Kassadin;Malzahar;RekSai;Velkoz
+9,Wanderer,,Ryze;RyzeBandleCity;RyzeDemacia;RyzeFreljord;RyzeIonia;RyzeNoxus;RyzePiltover;RyzeShadowIsles;RyzeShurima;RyzeTargon;RyzeZaun
+9,Yordle,,Heimerdinger;Kled;Poppy;Teemo;Tristana
+9,Zaun,,Ekko;Jinx;Urgot;Warwick;Zeri
+10,8-Bit,,Caitlyn;Corki;Garen;Riven
+10,Big Shot,,Corki;Ezreal;Jhin;Kaisa;MissFortune
+10,Brawler,,Gragas;Illaoi;Olaf;Sett;TahmKench;Zac
+10,Breakout,,Akali;Akali2
+10,Country,,Katarina;Samira;TahmKench;Thresh;Urgot
+10,Crowd Diver,,Evelynn;Katarina;Qiyana;Yone;Zed
+10,Dazzler,,Bard;Lux;Nami;TwistedFate;Ziggs
+10,Disco,,Blitzcrank;Gragas;Nami;Taric;TwistedFate
+10,EDM,,Jax;Lux;Zac;Zed
+10,EMO,,Amumu;Annie;Poppy;Vex
+10,Edgelord,,Kayle;Kayn;Riven;Viego;Yasuo;Yone
+10,Executioner,,Akali;Akali2;Karthus;Samira;Twitch;Vex
+10,Guardian,,Amumu;Kennen;Neeko;Pantheon;Taric;Thresh;Yorick
+10,Heartsteel,,Aphelios;Ezreal;KSante;Kayn;Sett;Yone
+10,Hyperpop,,Lulu;Ziggs
+10,ILLBEATS,,Illaoi
+10,Jazz,,Bard;Lucian;MissFortune
+10,KDA,,Ahri;Akali2;Evelynn;Kaisa;Lillia;Neeko;Seraphine
+10,Maestro,,Jhin
+10,Mixmaster,,Sona
+10,Mosher,,Gnar;Jax;Poppy;Sett;Urgot;Vi;Yorick
+10,Pentakill,,Gnar;Karthus;Kayle;Mordekaiser;Olaf;Viego;Yorick
+10,Punk,,Jinx;Pantheon;Twitch;Vi
+10,Rapidfire,,Aphelios;Caitlyn;Jinx;Lucian;Senna
+10,Sentinel,,Blitzcrank;Ekko;Garen;KSante;Lillia;Mordekaiser
+10,Set 3 Astro,,Set3Bard;Set3Gnar;Set3Nautilus;Set3Teemo
+10,Set 3 Battlecast,,Set3Cassiopeia;Set3Illaoi;Set3KogMaw;Set3Nocturne;Set3Urgot;Set3Viktor
+10,Set 3 Blademaster,,Set3Fiora;Set3Irelia;Set3MasterYi;Set3Riven;Set3Shen;Set3Xayah;Set3Yasuo
+10,Set 3 Blaster,,Set3Ezreal;Set3Graves;Set3Jinx;Set3KogMaw;Set3Lucian
+10,Set 3 Brawler,,Set3Blitzcrank;Set3Gnar;Set3Illaoi;Set3Malphite;Set3Vi
+10,Set 3 Celestial,,Set3Ashe;Set3Lulu;Set3Rakan;Set3Xayah;Set3XinZhao
+10,Set 3 Chrono,,Set3Blitzcrank;Set3Caitlyn;Set3Ezreal;Set3MonkeyKing;Set3Riven;Set3Shen;Set3Thresh;Set3TwistedFate
+10,Set 3 Cybernetic,,Set3Ekko;Set3Fiora;Set3Irelia;Set3Leona;Set3Lucian;Set3Vayne;Set3Vi
+10,Set 3 Dark Star,,Set3JarvanIV;Set3Jhin;Set3Karma;Set3Mordekaiser;Set3Shaco;Set3Xerath
+10,Set 3 Demolitionist,,Set3Gangplank;Set3Rumble;Set3Ziggs
+10,Set 3 Infiltrator,,Set3Ekko;Set3Fizz;Set3Nocturne;Set3Shaco;Set3Zed
+10,Set 3 Mana Reaver,,Set3Darius;Set3Irelia;Set3Thresh
+10,Set 3 Mech Pilot,,Set3Annie;Set3Fizz;Set3Rumble
+10,Set 3 Mercenary,,Set3Gangplank
+10,Set 3 Mystic,,Set3Bard;Set3Cassiopeia;Set3Karma;Set3Lulu;Set3Soraka
+10,Set 3 Paragon,,Set3Janna
+10,Set 3 Protector,,Set3JarvanIV;Set3Neeko;Set3Rakan;Set3Urgot;Set3XinZhao
+10,Set 3 Rebel,,Set3AurelionSol;Set3Jinx;Set3Malphite;Set3MasterYi;Set3Yasuo;Set3Zed;Set3Ziggs
+10,Set 3 Sniper,,Set3Ashe;Set3Caitlyn;Set3Jhin;Set3Teemo;Set3Vayne
+10,Set 3 Sorcerer,,Set3Ahri;Set3Annie;Set3Syndra;Set3TwistedFate;Set3Viktor;Set3Xerath;Set3Zoe
+10,Set 3 Space Pirate,,Set3Darius;Set3Gangplank;Set3Graves;Set3Jayce
+10,Set 3 Star Guardian,,Set3Ahri;Set3Janna;Set3Neeko;Set3Poppy;Set3Soraka;Set3Syndra;Set3Zoe
+10,Set 3 Starship,,Set3AurelionSol
+10,Set 3 Vanguard,,Set3Jayce;Set3Leona;Set3MonkeyKing;Set3Mordekaiser;Set3Nautilus;Set3Poppy
+10,Spellweaver,,Ahri;Annie;Ekko;Gragas;Lulu;Seraphine;Sona
+10,Superfan,,Gnar;Kennen;Lillia;Neeko
+10,True Damage,,Akali;Ekko;Kennen;Qiyana;Senna;Yasuo
+10,Wildcard,,Kayn
+11,Altruist,,Rakan;Riven;Soraka;XayahRakan
+11,Arcanist,,Ahri;Illaoi;Lissandra;Lux;Neeko;Syndra;Zoe
+11,Artist,,Hwei
+11,Behemoth,,ChoGath;Malphite;Ornn;Shen;Thresh;Udyr;Yorick
+11,Bruiser,,Aatrox;Galio;Kobuko;RekSai;Riven;Sylas;TahmKench
+11,Dragonlord,,Diana;Janna;LeeSin;Rakan;Xayah;XayahRakan
+11,Dryad,,Azir;Gnar;Kindred;Ornn;RekSai
+11,Duelist,,Darius;Irelia;LeeSin;Qiyana;Tristana;Volibear;Yasuo
+11,Fated,,Ahri;Aphelios;Kindred;Sett;Syndra;Thresh;Yasuo
+11,Fortune,,Annie;Kobuko;Teemo;Tristana;Zoe
+11,Ghostly,,Aatrox;Caitlyn;Illaoi;Kayn;Morgana;Shen
+11,Great,,MonkeyKing
+11,Heavenly,,Khazix;Malphite;MonkeyKing;Neeko;Qiyana;Soraka
+11,Inkshadow,,Aatrox;Jax;Kaisa;Senna;Udyr;Volibear
+11,Invoker,,Alune;Annie;Azir;Janna;KogMaw;Lillia
+11,Lovers,,Rakan;Xayah;XayahRakan
+11,Mythic,,Bard;ChoGath;Hwei;KogMaw;Lillia;Nautilus;Neeko;TahmKench
+11,Porcelain,,Amumu;Ashe;Lissandra;Lux
+11,Reaper,,Kayn;Khazix;Kindred;Yone
+11,Sage,,Diana;MonkeyKing;Morgana;Zyra
+11,Sniper,,Aphelios;Ashe;Caitlyn;KogMaw;Senna
+11,Spirit Walker,,Udyr
+11,Storyweaver,,Galio;Garen;Irelia;Riven;Sivir;Zoe;Zyra
+11,Trickshot,,Bard;Kaisa;Sivir;Teemo;Xayah;XayahRakan
+11,Umbral,,Alune;Darius;Sett;Sylas;Yone;Yorick
+11,Warden,,Amumu;Garen;Gnar;Illaoi;Jax;Nautilus;Sett
+11,Yordle Lord,,TFTEvent5YRVeigar
+12,Arcana,,Ahri;Hecarim;TahmKench;Xerath
+12,Ascendant,,Xerath
+12,Bastion,,Diana;Hecarim;Lillia;Nunu;Poppy;Shen;Taric
+12,Bat Queen,,Morgana
+12,Blaster,,Ezreal;Hwei;Rumble;Smolder;Tristana;Varus
+12,Chrono,,Camille;Jax;Karma;Vex;Zilean
+12,Dragon,,Nomsy;Shyvana;Smolder
+12,Druid,,MonkeyKing
+12,Eldritch,,Ashe;Briar;Elise;Mordekaiser;Nami;Nilah;Syndra
+12,Faerie,,Kalista;Katarina;Lillia;Milio;Rakan;Seraphine;Tristana
+12,Frost,,Diana;Hwei;Olaf;Swain;Twitch;Warwick;Zilean
+12,Honeymancy,,Blitzcrank;KogMaw;Nunu;Veigar;Ziggs
+12,Hunter,,Jinx;KogMaw;Nomsy;Olaf;Twitch
+12,Incantor,,Cassiopeia;Karma;Syndra;Ziggs
+12,Mage,,Galio;Nami;NorraYuumi;Seraphine;Soraka;Veigar;Vex
+12,Multistriker,,Akali;Ashe;Camille;Hecarim;Jax;Kalista;Kassadin
+12,Portal,,Ezreal;Galio;Jayce;Kassadin;NorraYuumi;Ryze;Taric;Zoe
+12,Preserver,,Bard;Morgana;Rakan;Zilean
+12,Pyro,,Akali;Nasus;Shen;Varus
+12,Ravenous,,Briar
+12,Scholar,,Ahri;Bard;Milio;Ryze;Zoe
+12,Set 5 Abomination,,Set5Brand;Set5Fiddlesticks;Set5Kalista;Set5Nunu
+12,Set 5 Assassin,,Set5Diana;Set5Khazix;Set5Nocturne;Set5Pyke;Set5Viego
+12,Set 5 Brawler,,Set5Gragas;Set5Nunu;Set5Sejuani;Set5Sett;Set5Volibear
+12,Set 5 Cannoneer,,Set5Lucian;Set5MissFortune;Set5Senna;Set5Tristana
+12,Set 5 Caretaker,,Set5Heimerdinger
+12,Set 5 Cavalier,,Set5Hecarim;Set5Kled;Set5Rell;Set5Sejuani
+12,Set 5 Cruel,,Set5Teemo
+12,Set 5 Dawnbringer,,Set5Garen;Set5Gragas;Set5Karma;Set5Khazix;Set5Nidalee;Set5Riven;Set5Soraka
+12,Set 5 Draconic,,Set5Ashe;Set5Galio;Set5Heimerdinger;Set5Sett;Set5Udyr;Set5Zyra
+12,Set 5 Forgotten,,Set5Draven;Set5Hecarim;Set5MissFortune;Set5Thresh;Set5Vayne;Set5Viego
+12,Set 5 Hellion,,Set5Kennen;Set5Kled;Set5Lulu;Set5Poppy;Set5Teemo;Set5Tristana;Set5Ziggs
+12,Set 5 Inanimate,,Set5Gwen
+12,Set 5 Invoker,,Set5Ivern;Set5Karma;Set5Syndra;Set5Teemo
+12,Set 5 Ironclad,,Set5Jax;Set5Nautilus;Set5Rell
+12,Set 5 Knight,,Set5Galio;Set5Garen;Set5Leona;Set5Nautilus;Set5Poppy;Set5Thresh
+12,Set 5 Legionnaire,,Set5Aatrox;Set5Draven;Set5Irelia;Set5Kalista;Set5Kayle;Set5Riven;Set5Yasuo
+12,Set 5 Mystic,,Set5Fiddlesticks;Set5Gwen;Set5Lulu;Set5Lux
+12,Set 5 Nightbringer,,Set5Aphelios;Set5Diana;Set5LeeSin;Set5Sejuani;Set5Vladimir;Set5Yasuo
+12,Set 5 Ranger,,Set5Akshan;Set5Aphelios;Set5Ashe;Set5Varus;Set5Vayne
+12,Set 5 Redeemed,,Set5Aatrox;Set5Kayle;Set5Leona;Set5Lux;Set5Rell;Set5Syndra;Set5Varus;Set5Velkoz
+12,Set 5 Renewer,,Set5Heimerdinger;Set5Ivern;Set5Rakan;Set5Soraka;Set5Vladimir
+12,Set 5 Revenant,,Set5Fiddlesticks;Set5Ivern;Set5Nocturne;Set5Volibear
+12,Set 5 Sentinel,,Set5Akshan;Set5Galio;Set5Irelia;Set5Lucian;Set5Olaf;Set5Pyke;Set5Rakan;Set5Senna
+12,Set 5 Skirmisher,,Set5Irelia;Set5Jax;Set5Kennen;Set5LeeSin;Set5Nidalee;Set5Olaf;Set5Udyr;Set5Viego
+12,Set 5 Spellweaver,,Set5Brand;Set5Velkoz;Set5Ziggs;Set5Zyra
+12,Set 5 Victorious,,Set5Garen
+12,Shapeshifter,,Briar;Elise;Jayce;Nasus;Neeko;Shyvana;Swain
+12,Sugarcraft,,Bard;Gwen;Jinx;Rumble;Soraka
+12,TFT 12 Best Friends,,NorraYuumi
+12,Vanguard,,Blitzcrank;Galio;Mordekaiser;Rumble;TahmKench;Warwick
+12,Warrior,,Akali;Fiora;Gwen;Katarina;Nilah
+12,Witchcraft,,Cassiopeia;Fiora;Morgana;Neeko;Poppy;Zoe
+13,Academy,3;4;5;6,Ezreal;Heimerdinger;Jayce;Leona;Lux
+13,Ambusher,2;3;4;5,Camille;Ekko;Jinx;Powder;Smeech
+13,Artillerist,2;4;6,Corki;Ezreal;Tristana;Urgot
+13,Automata,2;4;6,Amumu;Blitzcrank;KogMaw;Malzahar;Nocturne
+13,Banished Mage,1,Mel
+13,Black Rose,3;4;5;7,Cassiopeia;Elise;Leblanc;Morgana;Vladimir
+13,Blood Hunter,1,Warwick
+13,Bruiser,2;4;6,Elise;Nunu;Renni;Sett;Steb;Trundle
+13,Chem-Baron,3;4;5;6,Renata;Renni;Sevika;Silco;Singed;Smeech
+13,Conqueror,2;4;6;9,Ambessa;Darius;Draven;Mordekaiser;Rell;Swain
+13,Dominator,2;4;6,Blitzcrank;Cassiopeia;DrMundo;Mordekaiser;Silco;Ziggs
+13,Emissary,1;4,Ambessa;Garen;Nami;Tristana
+13,Enforcer,2;4;6;8;10,Caitlyn;Camille;Loris;Maddie;Steb;TwistedFate;Vi
+13,Experiment,3;5;7,DrMundo;Nunu;Twitch;Urgot;Warwick;Zyra
+13,Family,3;4;5,Powder;Vander;Violet
+13,Firelight,2;3;4,Ekko;Scar;Zeri
+13,Form Swapper,2;3;4,Elise;Gangplank;Jayce;Swain
+13,High Roller,1,Sevika
+13,Junker King,1,Rumble
+13,Machine Herald,1,Viktor
+13,Pit Fighter,2;4;6;8,Draven;Gangplank;Sett;Sevika;Urgot;Vi;Violet
+13,Quickstriker,2;3;4,Akali;Ambessa;Nocturne;TwistedFate
+13,Rebel,3;5;7;10,Akali;Ezreal;Illaoi;Irelia;Jinx;Sett;Vex;Zoe
+13,Scrap,2;4;6;9,Corki;Ekko;Gangplank;Powder;Rumble;Trundle;Ziggs
+13,Sentinel,2;4;6,Illaoi;Irelia;Leona;Loris;Rell;Rumble;Singed
+13,Set 4 Adept,,Set4Irelia;Set4Shen;Set4Yone
+13,Set 4 Assassin,,Set4Akali;Set4Diana;Set4Katarina;Set4Pyke;Set4Talon
+13,Set 4 Blacksmith,,Set4Ornn
+13,Set 4 Brawler,,Set4Chogath;Set4Maokai;Set4Nunu;Set4Sett;Set4Shyvana;Set4TahmKench;Set4Vi
+13,Set 4 Cultist,,Set4Aatrox;Set4Elise;Set4Kalista;Set4Pyke;Set4Sivir;Set4TwistedFate;Set4Vladimir;Set4Zilean
+13,Set 4 Daredevil,,Set4Samira
+13,Set 4 Divine,,Set4Irelia;Set4Jax;Set4Kayle;Set4LeeSin;Set4MonkeyKing;Set4Nasus
+13,Set 4 Dragonsoul,,Set4AurelionSol;Set4Brand;Set4Braum;Set4Olaf;Set4Shyvana;Set4Swain;Set4Tristana
+13,Set 4 Duelist,,Set4Fiora;Set4Jax;Set4Kalista;Set4LeeSin;Set4Tryndamere;Set4Yasuo
+13,Set 4 Elderwood,,Set4Lulu;Set4Maokai;Set4Nunu;Set4Ornn;Set4Rakan;Set4Veigar;Set4Xayah
+13,Set 4 Emperor,,Set4Azir
+13,Set 4 Enlightened,,Set4Fiora;Set4Irelia;Set4Janna;Set4Morgana;Set4Talon
+13,Set 4 Executioner,,Set4Kayle;Set4Kindred;Set4Xayah
+13,Set 4 Exile,,Set4Yasuo;Set4Yone
+13,Set 4 Fabled,,Set4Chogath;Set4Nautilus;Set4Neeko
+13,Set 4 Fortune,,Set4Annie;Set4Darius;Set4Katarina;Set4Sejuani;Set4TahmKench
+13,Set 4 Keeper,,Set4Azir;Set4Elise;Set4JarvanIV;Set4Kennen;Set4Rakan;Set4Xayah
+13,Set 4 Mage,,Set4Annie;Set4AurelionSol;Set4Brand;Set4Lulu;Set4TwistedFate;Set4Veigar
+13,Set 4 Mystic,,Set4Janna;Set4Neeko;Set4Shen;Set4Yuumi;Set4Zilean
+13,Set 4 Ninja,,Set4Akali;Set4Kennen;Set4Shen;Set4Zed
+13,Set 4 Sharpshooter,,Set4Nidalee;Set4Samira;Set4Sivir;Set4Teemo;Set4Tristana
+13,Set 4 Slayer,,Set4Darius;Set4Olaf;Set4Pyke;Set4Samira;Set4Tryndamere;Set4Zed
+13,Set 4 Spirit,,Set4Diana;Set4Kindred;Set4Teemo;Set4Yuumi
+13,Set 4 Syphoner,,Set4Morgana;Set4Nasus;Set4Swain;Set4Vladimir
+13,Set 4 The Boss,,Set4Sett
+13,Set 4 Vanguard,,Set4Aatrox;Set4Braum;Set4Garen;Set4MonkeyKing;Set4Nautilus;Set4Ornn;Set4Sejuani
+13,Set 4 Warlord,,Set4Azir;Set4Garen;Set4JarvanIV;Set4Katarina;Set4Nidalee;Set4Tryndamere;Set4Vi
+13,Sniper,2;4;6,Caitlyn;KogMaw;Maddie;Twitch;Zeri
+13,Sorcerer,2;4;6,Leblanc;Lux;Nami;Swain;Vladimir;Zoe;Zyra
+13,Visionary,2;4;6,Heimerdinger;Malzahar;Morgana;Nunu;Rell;Renata;Vex
+13,Watcher,2;4;6,Amumu;Darius;Garen;Scar;Vander;Vladimir
+14,AMP,,Annie;Naafiri;Nidalee;Samira;Yuumi
+14,Anima Squad,3;5;7;10,Aurora;Illaoi;Leona;Seraphine;Sylas;Vayne;Xayah;Yuumi
+14,Bastion,2;4;6,Galio;Illaoi;Jax;Poppy;Renekton;Sejuani;Shyvana
+14,Boom Bots,,Chogath;Fiddlesticks;KogMaw;Skarner;Urgot
+14,Bruiser,2;4;6,Alistar;Chogath;Darius;DrMundo;Gragas;Kobuko;Mordekaiser
+14,Cyberboss,2;3;4,Kobuko;Poppy;Veigar;Ziggs
+14,Cypher,3;4;5;6,Draven;Galio;Leblanc;Vi;Zed
+14,Divinicorp,1;2;3;4;5;6;7,Gragas;Morgana;Renekton;Rhaast;Senna;Vex
+14,Dynamo,2;3;4,Aurora;Elise;Jhin;MissFortune;Morgana
+14,Executioner,2;3;4;5,Graves;Rengar;Urgot;Varus;Vex
+14,Exotech,3;5;7;10,Jax;Jhin;Mordekaiser;Naafiri;Sejuani;Varus;Zeri
+14,Godofthe Net,1,Garen
+14,Golden Ox,2;4;6,Alistar;Annie;Aphelios;Graves;JarvanIV;Viego
+14,Marksman,2;4,Aphelios;Jhin;Jinx;Kindred;Xayah
+14,Nitro,3;4,Elise;Kindred;Nidalee;Shyvana
+14,Overlord,1,Renekton
+14,Rapidfire,2;4;6,Draven;Kindred;KogMaw;TwistedFate;Zeri
+14,Set 10 Big Shot,,Set10Corki;Set10Ezreal;Set10Jhin;Set10Kaisa;Set10MissFortune
+14,Set 10 Brawler,,Set10Gragas;Set10Illaoi;Set10Olaf;Set10Sett;Set10TahmKench;Set10Zac
+14,Set 10 Breakout,,Set10Akali;Set10Akali2
+14,Set 10 Country,,Set10Katarina;Set10Samira;Set10TahmKench;Set10Thresh;Set10Urgot
+14,Set 10 Crowd Diver,,Set10Evelynn;Set10Katarina;Set10Qiyana;Set10Yone;Set10Zed
+14,Set 10 Dazzler,,Set10Bard;Set10Lux;Set10Nami;Set10TwistedFate;Set10Ziggs
+14,Set 10 Disco,,Set10Blitzcrank;Set10Gragas;Set10Nami;Set10Taric;Set10TwistedFate
+14,Set 10 EDM,,Set10Jax;Set10Lux;Set10Zac;Set10Zed
+14,Set 10 EMO,,Set10Amumu;Set10Annie;Set10Poppy;Set10Vex
+14,Set 10 Edgelord,,Set10Kayle;Set10Kayn;Set10Riven;Set10Viego;Set10Yasuo;Set10Yone
+14,Set 10 Executioner,,Set10Akali;Set10Akali2;Set10Karthus;Set10Samira;Set10Twitch;Set10Vex
+14,Set 10 Guardian,,Set10Amumu;Set10Kennen;Set10Neeko;Set10Pantheon;Set10Taric;Set10Thresh;Set10Yorick
+14,Set 10 Heartsteel,,Set10Aphelios;Set10Ezreal;Set10KSante;Set10Kayn;Set10Sett;Set10Yone
+14,Set 10 Hyperpop,,Set10Lulu;Set10Ziggs
+14,Set 10 ILLBEATS,,Set10Illaoi
+14,Set 10 Jazz,,Set10Bard;Set10Lucian;Set10MissFortune
+14,Set 10 KDA,,Set10Ahri;Set10Akali2;Set10Evelynn;Set10Kaisa;Set10Lillia;Set10Neeko;Set10Seraphine
+14,Set 10 Maestro,,Set10Jhin
+14,Set 10 Mixmaster,,Set10Sona
+14,Set 10 Mosher,,Set10Gnar;Set10Jax;Set10Poppy;Set10Sett;Set10Urgot;Set10Vi;Set10Yorick
+14,Set 10 Pentakill,,Set10Gnar;Set10Karthus;Set10Kayle;Set10Mordekaiser;Set10Olaf;Set10Viego;Set10Yorick
+14,Set 10 Punk,,Set10Jinx;Set10Pantheon;Set10Twitch;Set10Vi
+14,Set 10 Rapidfire,,Set10Aphelios;Set10Caitlyn;Set10Jinx;Set10Lucian;Set10Senna
+14,Set 10 Sentinel,,Set10Blitzcrank;Set10Ekko;Set10Garen;Set10KSante;Set10Lillia;Set10Mordekaiser
+14,Set 10 Spellweaver,,Set10Ahri;Set10Annie;Set10Ekko;Set10Gragas;Set10Lulu;Set10Seraphine;Set10Sona
+14,Set 10 Superfan,,Set10Gnar;Set10Kennen;Set10Lillia;Set10Neeko
+14,Set 10 True Damage,,Set10Akali;Set10Ekko;Set10Kennen;Set10Qiyana;Set10Senna;Set10Yasuo
+14,Set 10 Wildcard,,Set10Kayn
+14,Set 108 Bit,,Set10Caitlyn;Set10Corki;Set10Garen;Set10Riven
+14,Slayer,2;4;6,DrMundo;JarvanIV;Senna;Shaco;Vayne;Zed
+14,Sniper,1,Varus
+14,Soul Killer,1,Viego
+14,Strategist,2;3;4;5,Ekko;Leblanc;Neeko;Yuumi;Ziggs
+14,Street Demon,3;5;7;10,Brand;DrMundo;Ekko;Jinx;Neeko;Rengar;Samira;Zyra
+14,Syndicate,3;5;7,Braum;Darius;MissFortune;Shaco;TwistedFate
+14,Techie,2;4;6;8,Brand;Fiddlesticks;Mordekaiser;Seraphine;Shyvana;Veigar;Viego;Zyra
+14,Vanguard,2;4;6,Braum;JarvanIV;Leona;Rhaast;Skarner;Sylas;Vi
+14,Virus,1,Zac
+15,Bastion,2;4;6,Braum;Garen;Leona;Rell;Shen;Swain;XinZhao
+15,Battle Academia,3;5;7;10,Caitlyn;Ezreal;Garen;Jayce;Katarina;Leona;Rakan;Yuumi
+15,Crystal Gambit,3;5;7;10,Ashe;Janna;Swain;Syndra;Vi;Zyra
+15,Duelist,2;4;6,Ashe;Gangplank;KaiSa;Kayle;Udyr;Viego
+15,Edgelord,2;4;6,Samira;Shen;Volibear;Xayah;Yasuo;Yone
+15,Executioner,2;3;4;5,Akali;Kalista;Katarina;Ryze;Senna
+15,Heavyweight,2;4;6,Aatrox;Darius;Jayce;Kobuko;Poppy;Zac
+15,Juggernaut,2;4;6,Aatrox;DrMundo;Naafiri;Sett;Udyr;Vi
+15,Luchador,2;4,Braum;DrMundo;Gnar;Volibear
+15,Mentor,1;2;4,Kobuko;Ryze;Udyr;Yasuo
+15,Mighty Mech,3;5;7,Aatrox;Gangplank;JarvanIV;Karma;Lucian;Senna;Yone
+15,Monster Trainer,1,KogMaw;Lulu;Rammus;Smolder
+15,Prodigy,2;3;4;5,Ezreal;Malzahar;Seraphine;Syndra;Yuumi
+15,Protector,2;4;6,Janna;KSante;Kennen;Malphite;Neeko;Rakan
+15,Rogue Captain,1,TwistedFate
+15,Rosemother,1,Zyra
+15,Sniper,2;3;4;5,Caitlyn;Gnar;Jhin;Jinx;Sivir;Varus
+15,Sorcerer,2;4;6,Ahri;Gwen;Karma;Kennen;Lucian;Lux;Swain
+15,Soul Fighter,2;4;6;8;11,Gwen;Kalista;Lux;Naafiri;Samira;Sett;Viego;XinZhao
+15,Stance Master,1,LeeSin
+15,Star Guardian,2;3;4;5;6;7;8;9;11,Ahri;Jinx;Neeko;Poppy;Rell;Seraphine;Syndra;Xayah
+15,Strategist,2;3;4;5,Janna;JarvanIV;Ryze;Ziggs
+15,Supreme Cells,2;3;4,Akali;Darius;KaiSa;Kennen
+15,The Champ,1,Braum
+15,The Crew,2,Malphite;Shen;Sivir;TwistedFate;Ziggs
+15,Wraith,2;4;6,Jhin;KSante;Kayle;Malzahar;Varus;Zac
+16,Arcanist,2;4;6,Ahri;Annie;Kogmaw;Lulu;Lux;Neeko;Swain;Sylas;Veigar
+16,Ascendant,1,Xerath
+16,Assimilator,1,Kaisa
+16,Bilgewater,3;5;7;10,Fizz;Gangplank;Graves;Illaoi;Miss Fortune;Nautilus;Tahm Kench;Twisted Fate
+16,Blacksmith,1,Ornn
+16,Bruiser,2;4;6,Dr Mundo;Illaoi;Kobuko & Yuumi;Rift Herald;Shen;Sion;Tahm Kench;Volibear;Wukong
+16,Caretaker,1,Bard
+16,Chainbreaker,1,Sylas
+16,Chronokeeper,1,Zilean
+16,Dark Child,1,Annie
+16,Darkin,1;2;3,Aatrox;Zaahen
+16,Defender,2;4;6,Darius;Garen;Jarvan IV;Kennen;Neeko;Rumble;Sejuani;Sylas;Vi
+16,Demacia,3;5;7;11,Galio;Garen;Jarvan IV;Lux;Poppy;Sona;Vayne;Xin Zhao
+16,Disruptor,2;4,Azir;Ekko;Gwen;Malzahar;Mel;Seraphine
+16,Dragonborn,1,Shyvana
+16,Emperor,1,Azir
+16,Eternal,1,Kindred
+16,Freljord,3;5;7,Anivia;Ashe;Braum;Lissandra;Sejuani;Tryndamere;Volibear
+16,Glutton,1,Tahm Kench
+16,Gunslinger,2;4,Graves;Jhin;Jinx;Lucian & Senna;Miss Fortune;T-Hex;Tristana
+16,Harvester,1,Fiddlesticks
+16,Heroic,1,Galio
+16,HexMech,1,T-Hex
+16,Huntress,1,Nidalee
+16,Immortal,1,Zaahen
+16,Invoker,2;4,Anivia;Kobuko & Yuumi;Leblanc;Lissandra;Milio;Orianna;Sona;Zilean
+16,Ionia,3;5;7;10,Ahri;Jhin;Kennen;Sett;Shen;Wukong;Xin Zhao;Yasuo;Yone;Yunara
+16,Ixtal,3;5;7,Brock;Milio;Neeko;Nidalee;Qiyana;Skarner
+16,Juggernaut,2;4;6,Blitzcrank;Briar;Chogath;Nautilus;Poppy;Shyvana;Singed;Swain
+16,Longshot,2;3;4;5,Caitlyn;Kaisa;Kogmaw;Teemo;Vayne;Ziggs
+16,Noxus,3;5;7;10,Ambessa;Briar;Darius;Draven;Leblanc;Mel;Sion;Swain
+16,Piltover,2;4;6,Caitlyn;Loris;Orianna;Seraphine;T-Hex;Vi
+16,Quickstriker,2;3;4;5,Ashe;Draven;Kindred;Twisted Fate;Viego;Warwick;Yunara
+16,Riftscourge,1,Baron Nashor
+16,Rune Mage,1,Ryze
+16,Shadow Isles,2;3;4;5,Gwen;Kalista;Thresh;Viego;Yorick
+16,Shurima,2;3;4,Azir;Nasus;Renekton;Xerath
+16,Slayer,2;4;6,Aatrox;Belveth;Briar;Gangplank;Qiyana;Tryndamere;Yasuo;Yone
+16,Soulbound,1,Lucian & Senna
+16,Star Forger,1,Aurelion Sol
+16,Targon,1,Aphelios;Aurelion Sol;Diana;Leona;Taric;Zoe
+16,The Boss,1,Sett
+16,Vanquisher,2;3;4;5,Ambessa;Fiddlesticks;Gangplank;Kalista;RekSai
+16,Void,2;4;6;9,Baron Nashor;Belveth;Chogath;Kaisa;Kogmaw;Malzahar;RekSai;Rift Herald
+16,Warden,2;3;4;5,Braum;Loris;Nautilus;Ornn;Thresh;Xin Zhao;Yorick
+16,World Ender,1,Aatrox
+16,Yordle,2;4;6;8;10,Fizz;Kennen;Kobuko & Yuumi;Lulu;Poppy;Rumble;Teemo;Tristana;Veigar;Ziggs
+16,Zaun,3;5;7,Blitzcrank;Dr Mundo;Ekko;Jinx;Singed;Vi;Warwick;Ziggs
+17,Anima,3;6,Aurora;Briar;Fiora;Illaoi;Jinx
+17,Arbiter,2;3,Diana;LeBlanc;Leona;Zoe
+17,Bastion,2;4;6,Aatrox;Jax;Ornn;Poppy;Rammus;Shen
+17,Brawler,2;4;6,Cho'Gath;Gragas;Maokai;Pantheon;Rek'Sai;Tahm Kench;Urgot
+17,Bulwark,1,Shen
+17,Challenger,2;3;4;5,Bel'Veth;Diana;Jinx;Kindred
+17,Commander,1,Sona
+17,Conduit,2;3;4;5,Aurelion Sol;Bard;Mordekaiser;Viktor;Zoe
+17,Dark Lady,1,Morgana
+17,Dark Star,2;4;6;9,Cho'Gath;Jhin;Kai'Sa;Karma;Lissandra;Mordekaiser
+17,Divine Duelist,1,Fiora
+17,Doomer,1,Vex
+17,Eradicator,1,Jhin
+17,Factory New,1,Graves
+17,Fateweaver,2;4,Caitlyn;Corki;Milio;Twisted Fate
+17,Galaxy Hunter,1,Zed
+17,Gun Goddess,1,Miss Fortune
+17,Marauder,2;4;6,Akali;Bel'Veth;Fiora;Master Yi;Urgot
+17,Mecha,3;4;6,Aurelion Sol;The Mighty Mech;Urgot
+17,Meeple,3;5;7;10,Bard;Corki;Fizz;Gnar;Meepsie;Poppy;Rammus;Veigar
+17,N.O.V.A.,2;5,Aatrox;Akali;Caitlyn;Kindred;Maokai
+17,Oracle,1,Tahm Kench
+17,Party Animal,1,Blitzcrank
+17,Primordian,2;3,Bel'Veth;Briar;Rek'Sai
+17,Psionic,2;4,Gragas;Master Yi;Pyke;Sona;Viktor
+17,Redeemer,1,Rhaast
+17,Replicator,2;4,Lissandra;Lulu;Nami;Pantheon;Veigar
+17,Rogue,2;3;4;5,Briar;Fizz;Gwen;Kai'Sa;Riven;Talon
+17,Shepherd,3;5;7,Illaoi;LeBlanc;Lissandra;Meepsie;Sona;Teemo
+17,Sniper,2;3;4,Ezreal;Gnar;Jhin;Samira;Xayah
+17,Space Groove,1;3;5;7;10,Blitzcrank;Gwen;Nami;Nasus;Ornn;Samira;Teemo
+17,Stargazer,3,Jax;Lulu;Nunu & Willump;Talon;Twisted Fate;Xayah
+17,Stargazer - Altar,3,
+17,Stargazer - Boar,,
+17,Stargazer - Fountain,3;5,
+17,Stargazer - Huntress,3;5;7,
+17,Stargazer - Medallion,3,
+17,Stargazer - Mountain,,
+17,Stargazer - Serpent,3;5;7,
+17,Timebreaker,2;3;4,Ezreal;Milio;Pantheon;Riven
+17,Vanguard,2;4;6,Blitzcrank;Illaoi;Leona;Mordekaiser;Nasus;Nunu & Willump
+17,Voyager,2;3;4;5;6;90,Aurora;Karma;Meepsie;Pyke;The Mighty Mech

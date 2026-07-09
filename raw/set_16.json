@@ -1,0 +1,1659 @@
+{
+  "units": [
+    {
+      "patch": 16,
+      "champion": "Anivia",
+      "cost": 1,
+      "traits": [
+        "Freljord",
+        "Invoker"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Blitzcrank",
+      "cost": 1,
+      "traits": [
+        "Zaun",
+        "Juggernaut"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Briar",
+      "cost": 1,
+      "traits": [
+        "Noxus",
+        "Juggernaut",
+        "Slayer"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Caitlyn",
+      "cost": 1,
+      "traits": [
+        "Piltover",
+        "Longshot"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Illaoi",
+      "cost": 1,
+      "traits": [
+        "Bilgewater",
+        "Bruiser"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Jarvan IV",
+      "cost": 1,
+      "traits": [
+        "Demacia",
+        "Defender"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Jhin",
+      "cost": 1,
+      "traits": [
+        "Ionia",
+        "Gunslinger"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Kogmaw",
+      "cost": 1,
+      "traits": [
+        "Void",
+        "Arcanist",
+        "Longshot"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Lulu",
+      "cost": 1,
+      "traits": [
+        "Yordle",
+        "Arcanist"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Qiyana",
+      "cost": 1,
+      "traits": [
+        "Ixtal",
+        "Slayer"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Rumble",
+      "cost": 1,
+      "traits": [
+        "Yordle",
+        "Defender"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Shen",
+      "cost": 1,
+      "traits": [
+        "Ionia",
+        "Bruiser"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Sona",
+      "cost": 1,
+      "traits": [
+        "Demacia",
+        "Invoker"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Viego",
+      "cost": 1,
+      "traits": [
+        "Shadow Isles",
+        "Quickstriker"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Aphelios",
+      "cost": 2,
+      "traits": [
+        "Targon"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Ashe",
+      "cost": 2,
+      "traits": [
+        "Freljord",
+        "Quickstriker"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Bard",
+      "cost": 2,
+      "traits": [
+        "Caretaker"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Chogath",
+      "cost": 2,
+      "traits": [
+        "Void",
+        "Juggernaut"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Ekko",
+      "cost": 2,
+      "traits": [
+        "Zaun",
+        "Disruptor"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Graves",
+      "cost": 2,
+      "traits": [
+        "Bilgewater",
+        "Gunslinger"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Neeko",
+      "cost": 2,
+      "traits": [
+        "Ixtal",
+        "Arcanist",
+        "Defender"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Orianna",
+      "cost": 2,
+      "traits": [
+        "Piltover",
+        "Invoker"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Poppy",
+      "cost": 2,
+      "traits": [
+        "Demacia",
+        "Yordle",
+        "Juggernaut"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "RekSai",
+      "cost": 2,
+      "traits": [
+        "Void",
+        "Vanquisher"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Sion",
+      "cost": 2,
+      "traits": [
+        "Noxus",
+        "Bruiser"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Teemo",
+      "cost": 2,
+      "traits": [
+        "Yordle",
+        "Longshot"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Tristana",
+      "cost": 2,
+      "traits": [
+        "Yordle",
+        "Gunslinger"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Tryndamere",
+      "cost": 2,
+      "traits": [
+        "Freljord",
+        "Slayer"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Twisted Fate",
+      "cost": 2,
+      "traits": [
+        "Bilgewater",
+        "Quickstriker"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Vi",
+      "cost": 2,
+      "traits": [
+        "Piltover",
+        "Zaun",
+        "Defender"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Xin Zhao",
+      "cost": 2,
+      "traits": [
+        "Demacia",
+        "Ionia",
+        "Warden"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Yasuo",
+      "cost": 2,
+      "traits": [
+        "Ionia",
+        "Slayer"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Yorick",
+      "cost": 2,
+      "traits": [
+        "Shadow Isles",
+        "Warden"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Ahri",
+      "cost": 3,
+      "traits": [
+        "Ionia",
+        "Arcanist"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Darius",
+      "cost": 3,
+      "traits": [
+        "Noxus",
+        "Defender"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Dr Mundo",
+      "cost": 3,
+      "traits": [
+        "Zaun",
+        "Bruiser"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Draven",
+      "cost": 3,
+      "traits": [
+        "Noxus",
+        "Quickstriker"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Gangplank",
+      "cost": 3,
+      "traits": [
+        "Bilgewater",
+        "Slayer",
+        "Vanquisher"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Gwen",
+      "cost": 3,
+      "traits": [
+        "Shadow Isles",
+        "Disruptor"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Jinx",
+      "cost": 3,
+      "traits": [
+        "Zaun",
+        "Gunslinger"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Kennen",
+      "cost": 3,
+      "traits": [
+        "Ionia",
+        "Yordle",
+        "Defender"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Kobuko & Yuumi",
+      "cost": 3,
+      "traits": [
+        "Yordle",
+        "Bruiser",
+        "Invoker"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Leblanc",
+      "cost": 3,
+      "traits": [
+        "Noxus",
+        "Invoker"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Leona",
+      "cost": 3,
+      "traits": [
+        "Targon"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Loris",
+      "cost": 3,
+      "traits": [
+        "Piltover",
+        "Warden"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Malzahar",
+      "cost": 3,
+      "traits": [
+        "Void",
+        "Disruptor"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Milio",
+      "cost": 3,
+      "traits": [
+        "Ixtal",
+        "Invoker"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Nautilus",
+      "cost": 3,
+      "traits": [
+        "Bilgewater",
+        "Juggernaut",
+        "Warden"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Sejuani",
+      "cost": 3,
+      "traits": [
+        "Freljord",
+        "Defender"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Vayne",
+      "cost": 3,
+      "traits": [
+        "Demacia",
+        "Longshot"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Zoe",
+      "cost": 3,
+      "traits": [
+        "Targon"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Ambessa",
+      "cost": 4,
+      "traits": [
+        "Noxus",
+        "Vanquisher"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Belveth",
+      "cost": 4,
+      "traits": [
+        "Void",
+        "Slayer"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Braum",
+      "cost": 4,
+      "traits": [
+        "Freljord",
+        "Warden"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Diana",
+      "cost": 4,
+      "traits": [
+        "Targon"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Fizz",
+      "cost": 4,
+      "traits": [
+        "Bilgewater",
+        "Yordle"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Garen",
+      "cost": 4,
+      "traits": [
+        "Demacia",
+        "Defender"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Kaisa",
+      "cost": 4,
+      "traits": [
+        "Assimilator",
+        "Void",
+        "Longshot"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Kalista",
+      "cost": 4,
+      "traits": [
+        "Shadow Isles",
+        "Vanquisher"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Lissandra",
+      "cost": 4,
+      "traits": [
+        "Freljord",
+        "Invoker"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Lux",
+      "cost": 4,
+      "traits": [
+        "Demacia",
+        "Arcanist"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Miss Fortune",
+      "cost": 4,
+      "traits": [
+        "Bilgewater",
+        "Gunslinger"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Nasus",
+      "cost": 4,
+      "traits": [
+        "Shurima"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Nidalee",
+      "cost": 4,
+      "traits": [
+        "Ixtal",
+        "Huntress"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Renekton",
+      "cost": 4,
+      "traits": [
+        "Shurima"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Rift Herald",
+      "cost": 4,
+      "traits": [
+        "Void",
+        "Bruiser"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Seraphine",
+      "cost": 4,
+      "traits": [
+        "Piltover",
+        "Disruptor"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Singed",
+      "cost": 4,
+      "traits": [
+        "Zaun",
+        "Juggernaut"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Skarner",
+      "cost": 4,
+      "traits": [
+        "Ixtal"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Swain",
+      "cost": 4,
+      "traits": [
+        "Noxus",
+        "Arcanist",
+        "Juggernaut"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Taric",
+      "cost": 4,
+      "traits": [
+        "Targon"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Veigar",
+      "cost": 4,
+      "traits": [
+        "Yordle",
+        "Arcanist"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Warwick",
+      "cost": 4,
+      "traits": [
+        "Zaun",
+        "Quickstriker"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Wukong",
+      "cost": 4,
+      "traits": [
+        "Ionia",
+        "Bruiser"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Yone",
+      "cost": 4,
+      "traits": [
+        "Ionia",
+        "Slayer"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Yunara",
+      "cost": 4,
+      "traits": [
+        "Ionia",
+        "Quickstriker"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Aatrox",
+      "cost": 5,
+      "traits": [
+        "Darkin",
+        "World Ender",
+        "Slayer"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Annie",
+      "cost": 5,
+      "traits": [
+        "Dark Child",
+        "Arcanist"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Azir",
+      "cost": 5,
+      "traits": [
+        "Emperor",
+        "Shurima",
+        "Disruptor"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Fiddlesticks",
+      "cost": 5,
+      "traits": [
+        "Harvester",
+        "Vanquisher"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Galio",
+      "cost": 5,
+      "traits": [
+        "Demacia",
+        "Heroic"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Kindred",
+      "cost": 5,
+      "traits": [
+        "Eternal",
+        "Quickstriker"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Lucian & Senna",
+      "cost": 5,
+      "traits": [
+        "Soulbound",
+        "Gunslinger"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Mel",
+      "cost": 5,
+      "traits": [
+        "Noxus",
+        "Disruptor"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Ornn",
+      "cost": 5,
+      "traits": [
+        "Blacksmith",
+        "Warden"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Sett",
+      "cost": 5,
+      "traits": [
+        "Ionia",
+        "The Boss"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Shyvana",
+      "cost": 5,
+      "traits": [
+        "Dragonborn",
+        "Juggernaut"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "T-Hex",
+      "cost": 5,
+      "traits": [
+        "HexMech",
+        "Piltover",
+        "Gunslinger"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Tahm Kench",
+      "cost": 5,
+      "traits": [
+        "Bilgewater",
+        "Glutton",
+        "Bruiser"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Thresh",
+      "cost": 5,
+      "traits": [
+        "Shadow Isles",
+        "Warden"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Volibear",
+      "cost": 5,
+      "traits": [
+        "Freljord",
+        "Bruiser"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Xerath",
+      "cost": 5,
+      "traits": [
+        "Shurima",
+        "Ascendant"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Ziggs",
+      "cost": 5,
+      "traits": [
+        "Yordle",
+        "Zaun",
+        "Longshot"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Zilean",
+      "cost": 5,
+      "traits": [
+        "Chronokeeper",
+        "Invoker"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Aurelion Sol",
+      "cost": 7,
+      "traits": [
+        "Targon",
+        "Star Forger"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Baron Nashor",
+      "cost": 7,
+      "traits": [
+        "Void",
+        "Riftscourge"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Brock",
+      "cost": 7,
+      "traits": [
+        "Ixtal"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Ryze",
+      "cost": 7,
+      "traits": [
+        "Rune Mage"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Sylas",
+      "cost": 7,
+      "traits": [
+        "Chainbreaker",
+        "Arcanist",
+        "Defender"
+      ]
+    },
+    {
+      "patch": 16,
+      "champion": "Zaahen",
+      "cost": 7,
+      "traits": [
+        "Darkin",
+        "Immortal"
+      ]
+    }
+  ],
+  "traits": [
+    {
+      "patch": 16,
+      "trait": "Arcanist",
+      "breakpoints": [
+        2,
+        4,
+        6
+      ],
+      "members": [
+        "Kogmaw",
+        "Lulu",
+        "Neeko",
+        "Ahri",
+        "Lux",
+        "Swain",
+        "Veigar",
+        "Annie",
+        "Sylas"
+      ],
+      "n_champions": 9
+    },
+    {
+      "patch": 16,
+      "trait": "Ascendant",
+      "breakpoints": [
+        1
+      ],
+      "members": [
+        "Xerath"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 16,
+      "trait": "Assimilator",
+      "breakpoints": [
+        1
+      ],
+      "members": [
+        "Kaisa"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 16,
+      "trait": "Bilgewater",
+      "breakpoints": [
+        3,
+        5,
+        7,
+        10
+      ],
+      "members": [
+        "Illaoi",
+        "Graves",
+        "Twisted Fate",
+        "Gangplank",
+        "Nautilus",
+        "Fizz",
+        "Miss Fortune",
+        "Tahm Kench"
+      ],
+      "n_champions": 8
+    },
+    {
+      "patch": 16,
+      "trait": "Blacksmith",
+      "breakpoints": [
+        1
+      ],
+      "members": [
+        "Ornn"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 16,
+      "trait": "Bruiser",
+      "breakpoints": [
+        2,
+        4,
+        6
+      ],
+      "members": [
+        "Illaoi",
+        "Shen",
+        "Sion",
+        "Dr Mundo",
+        "Kobuko & Yuumi",
+        "Rift Herald",
+        "Wukong",
+        "Tahm Kench",
+        "Volibear"
+      ],
+      "n_champions": 9
+    },
+    {
+      "patch": 16,
+      "trait": "Caretaker",
+      "breakpoints": [
+        1
+      ],
+      "members": [
+        "Bard"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 16,
+      "trait": "Chainbreaker",
+      "breakpoints": [
+        1
+      ],
+      "members": [
+        "Sylas"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 16,
+      "trait": "Chronokeeper",
+      "breakpoints": [
+        1
+      ],
+      "members": [
+        "Zilean"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 16,
+      "trait": "Dark Child",
+      "breakpoints": [
+        1
+      ],
+      "members": [
+        "Annie"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 16,
+      "trait": "Darkin",
+      "breakpoints": [
+        1,
+        2,
+        3
+      ],
+      "members": [
+        "Aatrox",
+        "Zaahen"
+      ],
+      "n_champions": 2
+    },
+    {
+      "patch": 16,
+      "trait": "Defender",
+      "breakpoints": [
+        2,
+        4,
+        6
+      ],
+      "members": [
+        "Jarvan IV",
+        "Rumble",
+        "Neeko",
+        "Vi",
+        "Darius",
+        "Kennen",
+        "Sejuani",
+        "Garen",
+        "Sylas"
+      ],
+      "n_champions": 9
+    },
+    {
+      "patch": 16,
+      "trait": "Demacia",
+      "breakpoints": [
+        3,
+        5,
+        7,
+        11
+      ],
+      "members": [
+        "Jarvan IV",
+        "Sona",
+        "Poppy",
+        "Xin Zhao",
+        "Vayne",
+        "Garen",
+        "Lux",
+        "Galio"
+      ],
+      "n_champions": 8
+    },
+    {
+      "patch": 16,
+      "trait": "Disruptor",
+      "breakpoints": [
+        2,
+        4
+      ],
+      "members": [
+        "Ekko",
+        "Gwen",
+        "Malzahar",
+        "Seraphine",
+        "Azir",
+        "Mel"
+      ],
+      "n_champions": 6
+    },
+    {
+      "patch": 16,
+      "trait": "Dragonborn",
+      "breakpoints": [
+        1
+      ],
+      "members": [
+        "Shyvana"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 16,
+      "trait": "Emperor",
+      "breakpoints": [
+        1
+      ],
+      "members": [
+        "Azir"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 16,
+      "trait": "Eternal",
+      "breakpoints": [
+        1
+      ],
+      "members": [
+        "Kindred"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 16,
+      "trait": "Freljord",
+      "breakpoints": [
+        3,
+        5,
+        7
+      ],
+      "members": [
+        "Anivia",
+        "Ashe",
+        "Tryndamere",
+        "Sejuani",
+        "Braum",
+        "Lissandra",
+        "Volibear"
+      ],
+      "n_champions": 7
+    },
+    {
+      "patch": 16,
+      "trait": "Glutton",
+      "breakpoints": [
+        1
+      ],
+      "members": [
+        "Tahm Kench"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 16,
+      "trait": "Gunslinger",
+      "breakpoints": [
+        2,
+        4
+      ],
+      "members": [
+        "Jhin",
+        "Graves",
+        "Tristana",
+        "Jinx",
+        "Miss Fortune",
+        "Lucian & Senna",
+        "T-Hex"
+      ],
+      "n_champions": 7
+    },
+    {
+      "patch": 16,
+      "trait": "Harvester",
+      "breakpoints": [
+        1
+      ],
+      "members": [
+        "Fiddlesticks"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 16,
+      "trait": "Heroic",
+      "breakpoints": [
+        1
+      ],
+      "members": [
+        "Galio"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 16,
+      "trait": "HexMech",
+      "breakpoints": [
+        1
+      ],
+      "members": [
+        "T-Hex"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 16,
+      "trait": "Huntress",
+      "breakpoints": [
+        1
+      ],
+      "members": [
+        "Nidalee"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 16,
+      "trait": "Immortal",
+      "breakpoints": [
+        1
+      ],
+      "members": [
+        "Zaahen"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 16,
+      "trait": "Invoker",
+      "breakpoints": [
+        2,
+        4
+      ],
+      "members": [
+        "Anivia",
+        "Sona",
+        "Orianna",
+        "Kobuko & Yuumi",
+        "Leblanc",
+        "Milio",
+        "Lissandra",
+        "Zilean"
+      ],
+      "n_champions": 8
+    },
+    {
+      "patch": 16,
+      "trait": "Ionia",
+      "breakpoints": [
+        3,
+        5,
+        7,
+        10
+      ],
+      "members": [
+        "Jhin",
+        "Shen",
+        "Xin Zhao",
+        "Yasuo",
+        "Ahri",
+        "Kennen",
+        "Wukong",
+        "Yone",
+        "Yunara",
+        "Sett"
+      ],
+      "n_champions": 10
+    },
+    {
+      "patch": 16,
+      "trait": "Ixtal",
+      "breakpoints": [
+        3,
+        5,
+        7
+      ],
+      "members": [
+        "Qiyana",
+        "Neeko",
+        "Milio",
+        "Nidalee",
+        "Skarner",
+        "Brock"
+      ],
+      "n_champions": 6
+    },
+    {
+      "patch": 16,
+      "trait": "Juggernaut",
+      "breakpoints": [
+        2,
+        4,
+        6
+      ],
+      "members": [
+        "Blitzcrank",
+        "Briar",
+        "Chogath",
+        "Poppy",
+        "Nautilus",
+        "Singed",
+        "Swain",
+        "Shyvana"
+      ],
+      "n_champions": 8
+    },
+    {
+      "patch": 16,
+      "trait": "Longshot",
+      "breakpoints": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "members": [
+        "Caitlyn",
+        "Kogmaw",
+        "Teemo",
+        "Vayne",
+        "Kaisa",
+        "Ziggs"
+      ],
+      "n_champions": 6
+    },
+    {
+      "patch": 16,
+      "trait": "Noxus",
+      "breakpoints": [
+        3,
+        5,
+        7,
+        10
+      ],
+      "members": [
+        "Briar",
+        "Sion",
+        "Darius",
+        "Draven",
+        "Leblanc",
+        "Ambessa",
+        "Swain",
+        "Mel"
+      ],
+      "n_champions": 8
+    },
+    {
+      "patch": 16,
+      "trait": "Piltover",
+      "breakpoints": [
+        2,
+        4,
+        6
+      ],
+      "members": [
+        "Caitlyn",
+        "Orianna",
+        "Vi",
+        "Loris",
+        "Seraphine",
+        "T-Hex"
+      ],
+      "n_champions": 6
+    },
+    {
+      "patch": 16,
+      "trait": "Quickstriker",
+      "breakpoints": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "members": [
+        "Viego",
+        "Ashe",
+        "Twisted Fate",
+        "Draven",
+        "Warwick",
+        "Yunara",
+        "Kindred"
+      ],
+      "n_champions": 7
+    },
+    {
+      "patch": 16,
+      "trait": "Riftscourge",
+      "breakpoints": [
+        1
+      ],
+      "members": [
+        "Baron Nashor"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 16,
+      "trait": "Rune Mage",
+      "breakpoints": [
+        1
+      ],
+      "members": [
+        "Ryze"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 16,
+      "trait": "Shadow Isles",
+      "breakpoints": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "members": [
+        "Viego",
+        "Yorick",
+        "Gwen",
+        "Kalista",
+        "Thresh"
+      ],
+      "n_champions": 5
+    },
+    {
+      "patch": 16,
+      "trait": "Shurima",
+      "breakpoints": [
+        2,
+        3,
+        4
+      ],
+      "members": [
+        "Nasus",
+        "Renekton",
+        "Azir",
+        "Xerath"
+      ],
+      "n_champions": 4
+    },
+    {
+      "patch": 16,
+      "trait": "Slayer",
+      "breakpoints": [
+        2,
+        4,
+        6
+      ],
+      "members": [
+        "Briar",
+        "Qiyana",
+        "Tryndamere",
+        "Yasuo",
+        "Gangplank",
+        "Belveth",
+        "Yone",
+        "Aatrox"
+      ],
+      "n_champions": 8
+    },
+    {
+      "patch": 16,
+      "trait": "Soulbound",
+      "breakpoints": [
+        1
+      ],
+      "members": [
+        "Lucian & Senna"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 16,
+      "trait": "Star Forger",
+      "breakpoints": [
+        1
+      ],
+      "members": [
+        "Aurelion Sol"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 16,
+      "trait": "Targon",
+      "breakpoints": [
+        1
+      ],
+      "members": [
+        "Aphelios",
+        "Leona",
+        "Zoe",
+        "Diana",
+        "Taric",
+        "Aurelion Sol"
+      ],
+      "n_champions": 6
+    },
+    {
+      "patch": 16,
+      "trait": "The Boss",
+      "breakpoints": [
+        1
+      ],
+      "members": [
+        "Sett"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 16,
+      "trait": "Vanquisher",
+      "breakpoints": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "members": [
+        "RekSai",
+        "Gangplank",
+        "Ambessa",
+        "Kalista",
+        "Fiddlesticks"
+      ],
+      "n_champions": 5
+    },
+    {
+      "patch": 16,
+      "trait": "Void",
+      "breakpoints": [
+        2,
+        4,
+        6,
+        9
+      ],
+      "members": [
+        "Kogmaw",
+        "Chogath",
+        "RekSai",
+        "Malzahar",
+        "Belveth",
+        "Kaisa",
+        "Rift Herald",
+        "Baron Nashor"
+      ],
+      "n_champions": 8
+    },
+    {
+      "patch": 16,
+      "trait": "Warden",
+      "breakpoints": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "members": [
+        "Xin Zhao",
+        "Yorick",
+        "Loris",
+        "Nautilus",
+        "Braum",
+        "Ornn",
+        "Thresh"
+      ],
+      "n_champions": 7
+    },
+    {
+      "patch": 16,
+      "trait": "World Ender",
+      "breakpoints": [
+        1
+      ],
+      "members": [
+        "Aatrox"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 16,
+      "trait": "Yordle",
+      "breakpoints": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "members": [
+        "Lulu",
+        "Rumble",
+        "Poppy",
+        "Teemo",
+        "Tristana",
+        "Kennen",
+        "Kobuko & Yuumi",
+        "Fizz",
+        "Veigar",
+        "Ziggs"
+      ],
+      "n_champions": 10
+    },
+    {
+      "patch": 16,
+      "trait": "Zaun",
+      "breakpoints": [
+        3,
+        5,
+        7
+      ],
+      "members": [
+        "Blitzcrank",
+        "Ekko",
+        "Vi",
+        "Dr Mundo",
+        "Jinx",
+        "Singed",
+        "Warwick",
+        "Ziggs"
+      ],
+      "n_champions": 8
+    }
+  ]
+}

@@ -1,0 +1,1152 @@
+{
+  "units": [
+    {
+      "patch": 17,
+      "champion": "Aatrox",
+      "cost": 1,
+      "traits": [
+        "N.O.V.A.",
+        "Bastion"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Briar",
+      "cost": 1,
+      "traits": [
+        "Anima",
+        "Primordian",
+        "Rogue"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Caitlyn",
+      "cost": 1,
+      "traits": [
+        "N.O.V.A.",
+        "Fateweaver"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Cho'Gath",
+      "cost": 1,
+      "traits": [
+        "Dark Star",
+        "Brawler"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Ezreal",
+      "cost": 1,
+      "traits": [
+        "Timebreaker",
+        "Sniper"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Leona",
+      "cost": 1,
+      "traits": [
+        "Arbiter",
+        "Vanguard"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Lissandra",
+      "cost": 1,
+      "traits": [
+        "Dark Star",
+        "Shepherd",
+        "Replicator"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Nasus",
+      "cost": 1,
+      "traits": [
+        "Space Groove",
+        "Vanguard"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Poppy",
+      "cost": 1,
+      "traits": [
+        "Meeple",
+        "Bastion"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Rek'Sai",
+      "cost": 1,
+      "traits": [
+        "Primordian",
+        "Brawler"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Talon",
+      "cost": 1,
+      "traits": [
+        "Stargazer",
+        "Rogue"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Teemo",
+      "cost": 1,
+      "traits": [
+        "Space Groove",
+        "Shepherd"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Twisted Fate",
+      "cost": 1,
+      "traits": [
+        "Stargazer",
+        "Fateweaver"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Veigar",
+      "cost": 1,
+      "traits": [
+        "Meeple",
+        "Replicator"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Akali",
+      "cost": 2,
+      "traits": [
+        "N.O.V.A.",
+        "Marauder"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Bel'Veth",
+      "cost": 2,
+      "traits": [
+        "Primordian",
+        "Challenger",
+        "Marauder"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Gnar",
+      "cost": 2,
+      "traits": [
+        "Meeple",
+        "Sniper"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Gragas",
+      "cost": 2,
+      "traits": [
+        "Psionic",
+        "Brawler"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Gwen",
+      "cost": 2,
+      "traits": [
+        "Space Groove",
+        "Rogue"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Jax",
+      "cost": 2,
+      "traits": [
+        "Stargazer",
+        "Bastion"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Jinx",
+      "cost": 2,
+      "traits": [
+        "Anima",
+        "Challenger"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Meepsie",
+      "cost": 2,
+      "traits": [
+        "Meeple",
+        "Shepherd",
+        "Voyager"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Milio",
+      "cost": 2,
+      "traits": [
+        "Timebreaker",
+        "Fateweaver"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Mordekaiser",
+      "cost": 2,
+      "traits": [
+        "Dark Star",
+        "Conduit",
+        "Vanguard"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Pantheon",
+      "cost": 2,
+      "traits": [
+        "Timebreaker",
+        "Brawler",
+        "Replicator"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Pyke",
+      "cost": 2,
+      "traits": [
+        "Psionic",
+        "Voyager"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Zoe",
+      "cost": 2,
+      "traits": [
+        "Arbiter",
+        "Conduit"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Aurora",
+      "cost": 3,
+      "traits": [
+        "Anima",
+        "Voyager"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Diana",
+      "cost": 3,
+      "traits": [
+        "Arbiter",
+        "Challenger"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Fizz",
+      "cost": 3,
+      "traits": [
+        "Meeple",
+        "Rogue"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Illaoi",
+      "cost": 3,
+      "traits": [
+        "Anima",
+        "Vanguard",
+        "Shepherd"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Kai'Sa",
+      "cost": 3,
+      "traits": [
+        "Dark Star",
+        "Rogue"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Lulu",
+      "cost": 3,
+      "traits": [
+        "Stargazer",
+        "Replicator"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Maokai",
+      "cost": 3,
+      "traits": [
+        "N.O.V.A.",
+        "Brawler"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Miss Fortune",
+      "cost": 3,
+      "traits": [
+        "Gun Goddess"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Ornn",
+      "cost": 3,
+      "traits": [
+        "Space Groove",
+        "Bastion"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Rhaast",
+      "cost": 3,
+      "traits": [
+        "Redeemer"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Samira",
+      "cost": 3,
+      "traits": [
+        "Space Groove",
+        "Sniper"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Urgot",
+      "cost": 3,
+      "traits": [
+        "Mecha",
+        "Brawler",
+        "Marauder"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Viktor",
+      "cost": 3,
+      "traits": [
+        "Psionic",
+        "Conduit"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Aurelion Sol",
+      "cost": 4,
+      "traits": [
+        "Mecha",
+        "Conduit"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Corki",
+      "cost": 4,
+      "traits": [
+        "Meeple",
+        "Fateweaver"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "The Mighty Mech",
+      "cost": 4,
+      "traits": [
+        "Mecha",
+        "Voyager"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Karma",
+      "cost": 4,
+      "traits": [
+        "Dark Star",
+        "Voyager"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Kindred",
+      "cost": 4,
+      "traits": [
+        "N.O.V.A.",
+        "Challenger"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "LeBlanc",
+      "cost": 4,
+      "traits": [
+        "Arbiter",
+        "Shepherd"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Master Yi",
+      "cost": 4,
+      "traits": [
+        "Psionic",
+        "Marauder"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Nami",
+      "cost": 4,
+      "traits": [
+        "Space Groove",
+        "Replicator"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Nunu & Willump",
+      "cost": 4,
+      "traits": [
+        "Stargazer",
+        "Vanguard"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Rammus",
+      "cost": 4,
+      "traits": [
+        "Meeple",
+        "Bastion"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Riven",
+      "cost": 4,
+      "traits": [
+        "Timebreaker",
+        "Rogue"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Tahm Kench",
+      "cost": 4,
+      "traits": [
+        "Oracle",
+        "Brawler"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Xayah",
+      "cost": 4,
+      "traits": [
+        "Stargazer",
+        "Sniper"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Morgana",
+      "cost": 4,
+      "traits": [
+        "Dark Lady"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Bard",
+      "cost": 5,
+      "traits": [
+        "Meeple",
+        "Conduit"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Blitzcrank",
+      "cost": 5,
+      "traits": [
+        "Party Animal",
+        "Space Groove",
+        "Vanguard"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Fiora",
+      "cost": 5,
+      "traits": [
+        "Divine Duelist",
+        "Anima",
+        "Marauder"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Graves",
+      "cost": 5,
+      "traits": [
+        "Factory New"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Jhin",
+      "cost": 5,
+      "traits": [
+        "Dark Star",
+        "Eradicator",
+        "Sniper"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Shen",
+      "cost": 5,
+      "traits": [
+        "Bulwark",
+        "Bastion"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Sona",
+      "cost": 5,
+      "traits": [
+        "Commander",
+        "Psionic",
+        "Shepherd"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Vex",
+      "cost": 5,
+      "traits": [
+        "Doomer"
+      ]
+    },
+    {
+      "patch": 17,
+      "champion": "Zed",
+      "cost": 5,
+      "traits": [
+        "Galaxy Hunter"
+      ]
+    }
+  ],
+  "traits": [
+    {
+      "patch": 17,
+      "trait": "Anima",
+      "breakpoints": [
+        3,
+        6
+      ],
+      "members": [
+        "Briar",
+        "Jinx",
+        "Aurora",
+        "Illaoi",
+        "Fiora"
+      ],
+      "n_champions": 5
+    },
+    {
+      "patch": 17,
+      "trait": "Arbiter",
+      "breakpoints": [
+        2,
+        3
+      ],
+      "members": [
+        "Leona",
+        "Zoe",
+        "Diana",
+        "LeBlanc"
+      ],
+      "n_champions": 4
+    },
+    {
+      "patch": 17,
+      "trait": "Bulwark",
+      "breakpoints": [],
+      "members": [
+        "Shen"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 17,
+      "trait": "Commander",
+      "breakpoints": [
+        1
+      ],
+      "members": [
+        "Sona"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 17,
+      "trait": "Dark Lady",
+      "breakpoints": [],
+      "members": [
+        "Morgana"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 17,
+      "trait": "Dark Star",
+      "breakpoints": [
+        2,
+        4,
+        6,
+        9
+      ],
+      "members": [
+        "Cho'Gath",
+        "Lissandra",
+        "Mordekaiser",
+        "Kai'Sa",
+        "Karma",
+        "Jhin"
+      ],
+      "n_champions": 6
+    },
+    {
+      "patch": 17,
+      "trait": "Divine Duelist",
+      "breakpoints": [],
+      "members": [
+        "Fiora"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 17,
+      "trait": "Doomer",
+      "breakpoints": [],
+      "members": [
+        "Vex"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 17,
+      "trait": "Eradicator",
+      "breakpoints": [],
+      "members": [
+        "Jhin"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 17,
+      "trait": "Factory New",
+      "breakpoints": [],
+      "members": [
+        "Graves"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 17,
+      "trait": "Galaxy Hunter",
+      "breakpoints": [],
+      "members": [
+        "Zed"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 17,
+      "trait": "Gun Goddess",
+      "breakpoints": [],
+      "members": [
+        "Miss Fortune"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 17,
+      "trait": "Mecha",
+      "breakpoints": [
+        3,
+        4,
+        6
+      ],
+      "members": [
+        "Urgot",
+        "Aurelion Sol",
+        "The Mighty Mech"
+      ],
+      "n_champions": 3
+    },
+    {
+      "patch": 17,
+      "trait": "Meeple",
+      "breakpoints": [
+        3,
+        5,
+        7,
+        10
+      ],
+      "members": [
+        "Poppy",
+        "Veigar",
+        "Gnar",
+        "Meepsie",
+        "Fizz",
+        "Corki",
+        "Rammus",
+        "Bard"
+      ],
+      "n_champions": 8
+    },
+    {
+      "patch": 17,
+      "trait": "N.O.V.A.",
+      "breakpoints": [
+        2,
+        5
+      ],
+      "members": [
+        "Aatrox",
+        "Caitlyn",
+        "Akali",
+        "Maokai",
+        "Kindred"
+      ],
+      "n_champions": 5
+    },
+    {
+      "patch": 17,
+      "trait": "Party Animal",
+      "breakpoints": [],
+      "members": [
+        "Blitzcrank"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 17,
+      "trait": "Primordian",
+      "breakpoints": [
+        2,
+        3
+      ],
+      "members": [
+        "Briar",
+        "Rek'Sai",
+        "Bel'Veth"
+      ],
+      "n_champions": 3
+    },
+    {
+      "patch": 17,
+      "trait": "Oracle",
+      "breakpoints": [],
+      "members": [
+        "Tahm Kench"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 17,
+      "trait": "Psionic",
+      "breakpoints": [
+        2,
+        4
+      ],
+      "members": [
+        "Gragas",
+        "Pyke",
+        "Viktor",
+        "Master Yi",
+        "Sona"
+      ],
+      "n_champions": 5
+    },
+    {
+      "patch": 17,
+      "trait": "Redeemer",
+      "breakpoints": [
+        1
+      ],
+      "members": [
+        "Rhaast"
+      ],
+      "n_champions": 1
+    },
+    {
+      "patch": 17,
+      "trait": "Space Groove",
+      "breakpoints": [
+        1,
+        3,
+        5,
+        7,
+        10
+      ],
+      "members": [
+        "Nasus",
+        "Teemo",
+        "Gwen",
+        "Ornn",
+        "Samira",
+        "Nami",
+        "Blitzcrank"
+      ],
+      "n_champions": 7
+    },
+    {
+      "patch": 17,
+      "trait": "Stargazer",
+      "breakpoints": [
+        3
+      ],
+      "members": [
+        "Talon",
+        "Twisted Fate",
+        "Jax",
+        "Lulu",
+        "Nunu & Willump",
+        "Xayah"
+      ],
+      "n_champions": 6
+    },
+    {
+      "patch": 17,
+      "trait": "Stargazer - Huntress",
+      "breakpoints": [
+        3,
+        5,
+        7
+      ],
+      "members": [],
+      "n_champions": 0
+    },
+    {
+      "patch": 17,
+      "trait": "Stargazer - Fountain",
+      "breakpoints": [
+        3,
+        5
+      ],
+      "members": [],
+      "n_champions": 0
+    },
+    {
+      "patch": 17,
+      "trait": "Stargazer - Medallion",
+      "breakpoints": [
+        3
+      ],
+      "members": [],
+      "n_champions": 0
+    },
+    {
+      "patch": 17,
+      "trait": "Stargazer - Mountain",
+      "breakpoints": [],
+      "members": [],
+      "n_champions": 0
+    },
+    {
+      "patch": 17,
+      "trait": "Stargazer - Serpent",
+      "breakpoints": [
+        3,
+        5,
+        7
+      ],
+      "members": [],
+      "n_champions": 0
+    },
+    {
+      "patch": 17,
+      "trait": "Stargazer - Altar",
+      "breakpoints": [
+        3
+      ],
+      "members": [],
+      "n_champions": 0
+    },
+    {
+      "patch": 17,
+      "trait": "Stargazer - Boar",
+      "breakpoints": [],
+      "members": [],
+      "n_champions": 0
+    },
+    {
+      "patch": 17,
+      "trait": "Timebreaker",
+      "breakpoints": [
+        2,
+        3,
+        4
+      ],
+      "members": [
+        "Ezreal",
+        "Milio",
+        "Pantheon",
+        "Riven"
+      ],
+      "n_champions": 4
+    },
+    {
+      "patch": 17,
+      "trait": "Bastion",
+      "breakpoints": [
+        2,
+        4,
+        6
+      ],
+      "members": [
+        "Aatrox",
+        "Poppy",
+        "Jax",
+        "Ornn",
+        "Rammus",
+        "Shen"
+      ],
+      "n_champions": 6
+    },
+    {
+      "patch": 17,
+      "trait": "Brawler",
+      "breakpoints": [
+        2,
+        4,
+        6
+      ],
+      "members": [
+        "Cho'Gath",
+        "Rek'Sai",
+        "Gragas",
+        "Pantheon",
+        "Maokai",
+        "Urgot",
+        "Tahm Kench"
+      ],
+      "n_champions": 7
+    },
+    {
+      "patch": 17,
+      "trait": "Challenger",
+      "breakpoints": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "members": [
+        "Bel'Veth",
+        "Jinx",
+        "Diana",
+        "Kindred"
+      ],
+      "n_champions": 4
+    },
+    {
+      "patch": 17,
+      "trait": "Conduit",
+      "breakpoints": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "members": [
+        "Mordekaiser",
+        "Zoe",
+        "Viktor",
+        "Aurelion Sol",
+        "Bard"
+      ],
+      "n_champions": 5
+    },
+    {
+      "patch": 17,
+      "trait": "Fateweaver",
+      "breakpoints": [
+        2,
+        4
+      ],
+      "members": [
+        "Caitlyn",
+        "Twisted Fate",
+        "Milio",
+        "Corki"
+      ],
+      "n_champions": 4
+    },
+    {
+      "patch": 17,
+      "trait": "Marauder",
+      "breakpoints": [
+        2,
+        4,
+        6
+      ],
+      "members": [
+        "Akali",
+        "Bel'Veth",
+        "Urgot",
+        "Master Yi",
+        "Fiora"
+      ],
+      "n_champions": 5
+    },
+    {
+      "patch": 17,
+      "trait": "Replicator",
+      "breakpoints": [
+        2,
+        4
+      ],
+      "members": [
+        "Lissandra",
+        "Veigar",
+        "Pantheon",
+        "Lulu",
+        "Nami"
+      ],
+      "n_champions": 5
+    },
+    {
+      "patch": 17,
+      "trait": "Rogue",
+      "breakpoints": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "members": [
+        "Briar",
+        "Talon",
+        "Gwen",
+        "Fizz",
+        "Kai'Sa",
+        "Riven"
+      ],
+      "n_champions": 6
+    },
+    {
+      "patch": 17,
+      "trait": "Shepherd",
+      "breakpoints": [
+        3,
+        5,
+        7
+      ],
+      "members": [
+        "Lissandra",
+        "Teemo",
+        "Meepsie",
+        "Illaoi",
+        "LeBlanc",
+        "Sona"
+      ],
+      "n_champions": 6
+    },
+    {
+      "patch": 17,
+      "trait": "Sniper",
+      "breakpoints": [
+        2,
+        3,
+        4
+      ],
+      "members": [
+        "Ezreal",
+        "Gnar",
+        "Samira",
+        "Xayah",
+        "Jhin"
+      ],
+      "n_champions": 5
+    },
+    {
+      "patch": 17,
+      "trait": "Vanguard",
+      "breakpoints": [
+        2,
+        4,
+        6
+      ],
+      "members": [
+        "Leona",
+        "Nasus",
+        "Mordekaiser",
+        "Illaoi",
+        "Nunu & Willump",
+        "Blitzcrank"
+      ],
+      "n_champions": 6
+    },
+    {
+      "patch": 17,
+      "trait": "Voyager",
+      "breakpoints": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        90
+      ],
+      "members": [
+        "Meepsie",
+        "Pyke",
+        "Aurora",
+        "The Mighty Mech",
+        "Karma"
+      ],
+      "n_champions": 5
+    }
+  ]
+}

@@ -1,0 +1,1861 @@
+{
+  "1:Wild": [
+    3
+  ],
+  "1:Gunslinger": [
+    2,
+    4
+  ],
+  "1:Yordle": [
+    3
+  ],
+  "1:Glacial": [
+    2
+  ],
+  "1:Hextech": [
+    2,
+    4
+  ],
+  "1:Blademaster": [
+    3
+  ],
+  "1:Exemplar": [
+    2,
+    4,
+    6
+  ],
+  "1:Sorcerer": [
+    3,
+    6
+  ],
+  "1:Guardian": [
+    2,
+    4
+  ],
+  "1:Brawler": [
+    2,
+    4
+  ],
+  "1:Imperial": [
+    2
+  ],
+  "1:Pirate": [
+    3
+  ],
+  "1:Shapeshifter": [
+    3
+  ],
+  "1:Ninja": [
+    3
+  ],
+  "1:Void": [
+    3
+  ],
+  "1:Ranger": [
+    3
+  ],
+  "1:Robot": [
+    1
+  ],
+  "1:Demon": [
+    3
+  ],
+  "1:Assassin": [
+    3,
+    6
+  ],
+  "3:Sniper": [
+    2,
+    4
+  ],
+  "3:Celestial": [
+    2,
+    4,
+    6
+  ],
+  "3:Mystic": [
+    2,
+    4
+  ],
+  "3:Rebel": [
+    3,
+    6,
+    9
+  ],
+  "3:Space Pirate": [
+    2,
+    4
+  ],
+  "3:Dark Star": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "3:Battlecast": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "3:Starship": [
+    1
+  ],
+  "3:Astro": [
+    3
+  ],
+  "3:Blademaster": [
+    3,
+    6,
+    9
+  ],
+  "3:Chrono": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "3:Void": [
+    3
+  ],
+  "3:Vanguard": [
+    2,
+    4,
+    6
+  ],
+  "3:Protector": [
+    2,
+    4,
+    6
+  ],
+  "3:Star Guardian": [
+    3,
+    6,
+    9
+  ],
+  "3:Brawler": [
+    2,
+    4
+  ],
+  "3:Cybernetic": [
+    3,
+    6
+  ],
+  "3:Sorcerer": [
+    2,
+    4,
+    6
+  ],
+  "3:Mercenary": [
+    1
+  ],
+  "3:Valkyrie": [
+    2
+  ],
+  "3:Mech-Pilot": [
+    3
+  ],
+  "3:Mana-Reaver": [
+    2
+  ],
+  "3:Blaster": [
+    2,
+    4
+  ],
+  "3:Demolitionist": [
+    2
+  ],
+  "3:Paragon": [
+    1
+  ],
+  "3:Infiltrator": [
+    2,
+    4,
+    6
+  ],
+  "4:Brawler": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "4:Ninja": [
+    1,
+    4
+  ],
+  "4:Duelist": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "4:Mage": [
+    3,
+    5,
+    7,
+    10
+  ],
+  "4:Sharpshooter": [
+    2,
+    4,
+    6
+  ],
+  "4:Hunter": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "4:Mystic": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "4:Fortune": [
+    3,
+    6,
+    10
+  ],
+  "4:Elderwood": [
+    3,
+    6,
+    9
+  ],
+  "4:Moonlight": [
+    3,
+    5
+  ],
+  "4:Exile": [
+    1,
+    2
+  ],
+  "4:Shade": [
+    2,
+    3,
+    4
+  ],
+  "4:The Boss": [
+    1
+  ],
+  "4:Enlightened": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "4:Adept": [
+    2,
+    3,
+    4
+  ],
+  "4:Tormented": [
+    1
+  ],
+  "4:Divine": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "4:Cultist": [
+    3,
+    6,
+    9,
+    11
+  ],
+  "4:Assassin": [
+    2,
+    4,
+    6
+  ],
+  "4:Emperor": [
+    1
+  ],
+  "4:Dazzler": [
+    2,
+    4
+  ],
+  "4:Warlord": [
+    3,
+    6,
+    9,
+    11
+  ],
+  "4:Dusk": [
+    2,
+    4,
+    6
+  ],
+  "4:Keeper": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "4:Spirit": [
+    2,
+    4,
+    6
+  ],
+  "4:Vanguard": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "5:Brawler": [
+    2,
+    4,
+    6
+  ],
+  "5:God-King": [
+    1
+  ],
+  "5:Legionnaire": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "5:Redeemed": [
+    3,
+    6,
+    9
+  ],
+  "5:Hellion": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "5:Spellweaver": [
+    2,
+    4,
+    6
+  ],
+  "5:Nightbringer": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "5:Caretaker": [
+    1
+  ],
+  "5:Mystic": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "5:Ranger": [
+    2,
+    4,
+    6
+  ],
+  "5:Cruel": [
+    1
+  ],
+  "5:Cannoneer": [
+    2,
+    4,
+    6
+  ],
+  "5:Inanimate": [
+    1
+  ],
+  "5:Abomination": [
+    3,
+    4,
+    5
+  ],
+  "5:Assassin": [
+    2,
+    4,
+    6
+  ],
+  "5:Draconic": [
+    3,
+    5
+  ],
+  "5:Revenant": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "5:Skirmisher": [
+    3,
+    6,
+    9
+  ],
+  "5:Cavalier": [
+    2,
+    3,
+    4
+  ],
+  "5:Victorious": [
+    1
+  ],
+  "5:Ironclad": [
+    2,
+    3,
+    4
+  ],
+  "5:Sentinel": [
+    3,
+    6,
+    9
+  ],
+  "5:Invoker": [
+    2,
+    4
+  ],
+  "5:Renewer": [
+    2,
+    4,
+    6
+  ],
+  "5:Knight": [
+    2,
+    4,
+    6
+  ],
+  "5:Forgotten": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "5:Dawnbringer": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "7:Ragewing": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "7:Astral": [
+    3,
+    5,
+    8
+  ],
+  "7:Shapeshifter": [
+    2,
+    4
+  ],
+  "7:Monolith": [
+    3
+  ],
+  "7:Whispers": [
+    2,
+    4,
+    6
+  ],
+  "7:Assassin": [
+    2,
+    4,
+    6
+  ],
+  "7:Bruiser": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "7:Mystic": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "7:Shimmerscale": [
+    3,
+    5,
+    7,
+    9,
+    10
+  ],
+  "7:Mage": [
+    3,
+    5,
+    7,
+    9
+  ],
+  "7:Tempest": [
+    2,
+    4,
+    6,
+    8,
+    10
+  ],
+  "7:Jade": [
+    3,
+    5,
+    7,
+    11
+  ],
+  "7:Scalescorn": [
+    2,
+    4,
+    6
+  ],
+  "7:Starcaller": [
+    1
+  ],
+  "7:Dragonmancer": [
+    2,
+    4,
+    6,
+    9
+  ],
+  "7:Lagoon": [
+    3,
+    6,
+    9,
+    12
+  ],
+  "7:Dragon": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "7:Guild": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "7:Swiftshot": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "7:Mirage": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "7:Bard": [
+    1
+  ],
+  "7:Darkflight": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "7:Evoker": [
+    2,
+    3,
+    4
+  ],
+  "7:Cavalier": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "7:Prodigy": [
+    3
+  ],
+  "7:Spell Thief": [
+    1
+  ],
+  "7:Guardian": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "7:Cannoneer": [
+    2,
+    4,
+    6
+  ],
+  "7:Warrior": [
+    2,
+    4,
+    6
+  ],
+  "13:Automata": [
+    2,
+    4,
+    6
+  ],
+  "13:Menaces": [
+    2
+  ],
+  "13:Sorcerer": [
+    2,
+    4,
+    6
+  ],
+  "13:Scrap": [
+    2,
+    4,
+    6,
+    9
+  ],
+  "13:Banished Mage": [
+    1
+  ],
+  "13:Artillerist": [
+    2,
+    4,
+    6
+  ],
+  "13:Form Swapper": [
+    2,
+    3,
+    4
+  ],
+  "13:Emissary": [
+    1,
+    4
+  ],
+  "13:Martial Law": [
+    2
+  ],
+  "13:Sentinel": [
+    2,
+    4,
+    6
+  ],
+  "13:Reunion": [
+    2
+  ],
+  "13:Family": [
+    3,
+    4,
+    5
+  ],
+  "13:Ambusher": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "13:Sisters": [
+    2
+  ],
+  "13:Visionary": [
+    2,
+    4,
+    6
+  ],
+  "13:Sniper": [
+    2,
+    4,
+    6
+  ],
+  "13:Conqueror": [
+    2,
+    4,
+    6,
+    9
+  ],
+  "13:Rammus": [
+    1
+  ],
+  "13:High Roller": [
+    1
+  ],
+  "13:Academy": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "13:Chem-Baron": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "13:Rebel": [
+    3,
+    5,
+    7,
+    10
+  ],
+  "13:Dominator": [
+    2,
+    4,
+    6
+  ],
+  "13:Pit Fighter": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "13:What Could Have Been": [
+    2
+  ],
+  "13:Enforcer": [
+    2,
+    4,
+    6,
+    8,
+    10
+  ],
+  "13:Firelight": [
+    2,
+    3,
+    4
+  ],
+  "13:Unlikely Duo": [
+    2
+  ],
+  "13:Betrayal": [
+    2
+  ],
+  "13:Experiment": [
+    3,
+    5,
+    7
+  ],
+  "13:Machine Herald": [
+    1
+  ],
+  "13:Bruiser": [
+    2,
+    4,
+    6
+  ],
+  "13:Blood Hunter": [
+    1
+  ],
+  "13:Junker King": [
+    1
+  ],
+  "13:Black Rose": [
+    3,
+    4,
+    5,
+    7
+  ],
+  "13:Quickstriker": [
+    2,
+    3,
+    4
+  ],
+  "13:Geniuses": [
+    2
+  ],
+  "13:Watcher": [
+    2,
+    4,
+    6
+  ],
+  "14:Divinicorp": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "14:Street Demon": [
+    3,
+    5,
+    7,
+    10
+  ],
+  "14:A.M.P.": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "14:Anima Squad": [
+    3,
+    5,
+    7,
+    10
+  ],
+  "14:Vanguard": [
+    2,
+    4,
+    6
+  ],
+  "14:Slayer": [
+    2,
+    4,
+    6
+  ],
+  "14:Soul Killer": [
+    1
+  ],
+  "14:Cyberboss": [
+    2,
+    3,
+    4
+  ],
+  "14:Executioner": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "14:Bastion": [
+    2,
+    4,
+    6
+  ],
+  "14:Exotech": [
+    3,
+    5,
+    7,
+    10
+  ],
+  "14:Overlord": [
+    1
+  ],
+  "14:God of the Net": [
+    1
+  ],
+  "14:Rapidfire": [
+    2,
+    4,
+    6
+  ],
+  "14:Strategist": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "14:Bruiser": [
+    2,
+    4,
+    6
+  ],
+  "14:Marksman": [
+    2,
+    4
+  ],
+  "14:Golden Ox": [
+    2,
+    4,
+    6
+  ],
+  "14:BoomBot": [
+    2,
+    4,
+    6
+  ],
+  "14:Techie": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "14:Dynamo": [
+    2,
+    3,
+    4
+  ],
+  "14:Virus": [
+    1
+  ],
+  "14:Syndicate": [
+    3,
+    5,
+    7
+  ],
+  "14:Nitro": [
+    3,
+    4
+  ],
+  "14:Sniper": [
+    1
+  ],
+  "14:Cypher": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "15:Executioner": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "15:Star Student": [
+    1,
+    2
+  ],
+  "15:Infernal Speed": [
+    1
+  ],
+  "15:Unstoppable": [
+    1
+  ],
+  "15:Denting Blows": [
+    1
+  ],
+  "15:Stance Master": [
+    1
+  ],
+  "15:Magic Expert": [
+    1
+  ],
+  "15:Mastermind": [
+    1
+  ],
+  "15:Edgelord": [
+    2,
+    4,
+    6
+  ],
+  "15:Crystal Gambit": [
+    3,
+    5,
+    7,
+    10
+  ],
+  "15:Best Defense": [
+    1
+  ],
+  "15:Max Vitality": [
+    1
+  ],
+  "15:Wind Wall": [
+    1
+  ],
+  "15:Ordinary": [
+    1
+  ],
+  "15:Colossal": [
+    1,
+    2
+  ],
+  "15:Robo Ranger": [
+    1
+  ],
+  "15:Max Attack": [
+    1
+  ],
+  "15:All Out": [
+    1
+  ],
+  "15:Golden Edge": [
+    1
+  ],
+  "15:Regenerative": [
+    1
+  ],
+  "15:Unflinching": [
+    1
+  ],
+  "15:Rocket Grab": [
+    1
+  ],
+  "15:Stretchy Arms": [
+    1
+  ],
+  "15:Blood Brothers": [
+    1
+  ],
+  "15:Hero's Arc": [
+    1
+  ],
+  "15:Pack Tactics": [
+    1
+  ],
+  "15:Rising Chaos": [
+    1
+  ],
+  "15:Midas Touch": [
+    1
+  ],
+  "15:Sniper": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "15:Star Guardian": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11
+  ],
+  "15:Mage": [
+    1
+  ],
+  "15:Shine Brighter": [
+    1
+  ],
+  "15:Solar Breath": [
+    1
+  ],
+  "15:Fury Break": [
+    1
+  ],
+  "15:Precision": [
+    1
+  ],
+  "15:Ice Bender": [
+    1
+  ],
+  "15:100 Push Ups": [
+    1
+  ],
+  "15:Heart of Gold": [
+    1
+  ],
+  "15:Veteran": [
+    1
+  ],
+  "15:Tank-zilla": [
+    1
+  ],
+  "15:Fighter Spirit": [
+    1
+  ],
+  "15:Space Ace": [
+    1
+  ],
+  "15:Weights": [
+    1
+  ],
+  "15:Heavyweight": [
+    2,
+    4,
+    6
+  ],
+  "15:Spiky Shell": [
+    1
+  ],
+  "15:Hyperactive": [
+    1
+  ],
+  "15:The Crew": [
+    2
+  ],
+  "15:Tentacle Smash": [
+    1
+  ],
+  "15:Mech Pilot": [
+    1,
+    2
+  ],
+  "15:Cyclone Rush": [
+    1,
+    2
+  ],
+  "15:Sky Piercer": [
+    1
+  ],
+  "15:Gather Force": [
+    1
+  ],
+  "15:Corner Carry": [
+    1
+  ],
+  "15:Killer Instinct": [
+    1
+  ],
+  "15:Atomic": [
+    1
+  ],
+  "15:Quick Tag": [
+    1
+  ],
+  "15:Selfish": [
+    1
+  ],
+  "15:S.O.L.E. Fighter": [
+    1
+  ],
+  "15:Stand Alone": [
+    1
+  ],
+  "15:Supreme Cells": [
+    2,
+    3,
+    4
+  ],
+  "15:Round Two": [
+    1
+  ],
+  "15:Over 9000": [
+    1
+  ],
+  "15:Max Speed": [
+    1
+  ],
+  "15:Keen Eye": [
+    1
+  ],
+  "15:Drift Duo": [
+    1
+  ],
+  "15:Soul Fighter": [
+    2,
+    4,
+    6,
+    8,
+    11
+  ],
+  "15:Bladenado": [
+    1
+  ],
+  "15:Wonder Twins": [
+    1,
+    2
+  ],
+  "15:Super Mega": [
+    1
+  ],
+  "15:Hat Trick": [
+    1
+  ],
+  "15:Superstar": [
+    1
+  ],
+  "15:Max Arcana": [
+    1
+  ],
+  "15:Final Ascent": [
+    1
+  ],
+  "15:Living Wall": [
+    1
+  ],
+  "15:Blink Attack": [
+    1
+  ],
+  "15:Mana Rush": [
+    1
+  ],
+  "15:The Champ": [
+    1
+  ],
+  "15:Rare Treat": [
+    1
+  ],
+  "15:Surge 66": [
+    1
+  ],
+  "15:Snax Time": [
+    1
+  ],
+  "15:Final Form": [
+    1
+  ],
+  "15:Classy": [
+    1
+  ],
+  "15:Bonus Bloom": [
+    1
+  ],
+  "15:Serious Slam": [
+    1
+  ],
+  "15:Sorcerer": [
+    2,
+    4,
+    6
+  ],
+  "15:Needlework": [
+    1
+  ],
+  "15:Hungry Hero": [
+    1
+  ],
+  "15:Bullet Hell": [
+    1
+  ],
+  "15:Noxious Trap": [
+    1
+  ],
+  "15:Finalist": [
+    1
+  ],
+  "15:Adaptive Skin": [
+    1
+  ],
+  "15:Hemorrhage": [
+    1
+  ],
+  "15:Fairy Tail": [
+    1
+  ],
+  "15:Monster Trainer": [
+    1
+  ],
+  "15:Juggernaut": [
+    2,
+    4,
+    6
+  ],
+  "15:Rosemother": [
+    1
+  ],
+  "15:Critical Threat": [
+    1
+  ],
+  "15:Demolitionist": [
+    1
+  ],
+  "15:Storm Bender": [
+    1,
+    2
+  ],
+  "15:Mechablade": [
+    1
+  ],
+  "15:Doomsayer": [
+    1
+  ],
+  "15:Shadow Clone": [
+    1
+  ],
+  "15:Dread Note": [
+    1,
+    2
+  ],
+  "15:Pursuit": [
+    1
+  ],
+  "15:Corrupted": [
+    1
+  ],
+  "15:Warming Up": [
+    1
+  ],
+  "15:Corrosive": [
+    1
+  ],
+  "15:Soul Chipper": [
+    1
+  ],
+  "15:Double Down": [
+    1
+  ],
+  "15:Thrillseeker": [
+    1,
+    2
+  ],
+  "15:Untouchable": [
+    1
+  ],
+  "15:Efficient": [
+    1
+  ],
+  "15:Rogue Captain": [
+    1
+  ],
+  "15:Annihilation": [
+    1
+  ],
+  "15:Resistant": [
+    1
+  ],
+  "15:Mentor": [
+    1,
+    2,
+    4
+  ],
+  "15:Tiny Terror": [
+    1
+  ],
+  "15:Trickster": [
+    1,
+    2
+  ],
+  "15:Caretaker": [
+    1
+  ],
+  "15:Mind Battery": [
+    1
+  ],
+  "15:Attempt #37": [
+    1
+  ],
+  "15:Kahunahuna": [
+    1
+  ],
+  "15:Duelist": [
+    2,
+    4,
+    6
+  ],
+  "15:Attack Expert": [
+    1
+  ],
+  "15:Strategist": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "15:Bastion": [
+    2,
+    4,
+    6
+  ],
+  "15:Star Sailor": [
+    1,
+    2
+  ],
+  "15:Not Done Yet": [
+    1
+  ],
+  "15:Ramping Rage": [
+    1
+  ],
+  "15:Power Font": [
+    1
+  ],
+  "15:Final Boss": [
+    1
+  ],
+  "15:Dark Amulet": [
+    1
+  ],
+  "15:Wraith": [
+    2,
+    4,
+    6
+  ],
+  "15:Supremacy": [
+    1
+  ],
+  "15:Prodigy": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "15:Singularity": [
+    1
+  ],
+  "15:Team Captain": [
+    1,
+    2
+  ],
+  "15:Bestest Boy": [
+    1
+  ],
+  "15:Super Genius": [
+    1
+  ],
+  "15:2XKO": [
+    1
+  ],
+  "15:Doom Barrage": [
+    1
+  ],
+  "15:Protector": [
+    2,
+    4,
+    6
+  ],
+  "15:Frost Touch": [
+    1
+  ],
+  "15:Golden Gloves": [
+    1
+  ],
+  "15:Spirit Sword": [
+    1
+  ],
+  "15:Inner Fire": [
+    1
+  ],
+  "15:Stalking Dart": [
+    1
+  ],
+  "15:Body Change": [
+    1
+  ],
+  "15:Ultra Stance": [
+    1
+  ],
+  "15:Pure Heart": [
+    1
+  ],
+  "15:Battle Academia": [
+    3,
+    5,
+    7,
+    10
+  ],
+  "15:404 Power Up": [
+    1
+  ],
+  "15:Mechador": [
+    1
+  ],
+  "15:Crimson Veil": [
+    1
+  ],
+  "15:Supreme Surge": [
+    1
+  ],
+  "15:Fusion Dance": [
+    1
+  ],
+  "15:Assassinate": [
+    1,
+    2
+  ],
+  "15:Fan Service": [
+    1,
+    2
+  ],
+  "15:Gem Core": [
+    1
+  ],
+  "15:Socialite": [
+    1
+  ],
+  "15:Momentum": [
+    1
+  ],
+  "15:2X Contender": [
+    1
+  ],
+  "15:Strong Spark": [
+    1
+  ],
+  "15:Essence Share": [
+    1
+  ],
+  "15:Bludgeoner": [
+    1
+  ],
+  "15:Artistic KO": [
+    1
+  ],
+  "15:Doublestrike": [
+    1
+  ],
+  "15:Luchador": [
+    2,
+    4
+  ],
+  "15:Starry Knight": [
+    1
+  ],
+  "15:On The Edge": [
+    1
+  ],
+  "15:Stand United": [
+    1
+  ],
+  "15:Desperado": [
+    1
+  ],
+  "15:Mighty Mech": [
+    3,
+    5,
+    7
+  ],
+  "16:Poison Pals": [
+    2
+  ],
+  "16:Ascendant": [
+    1
+  ],
+  "16:Freljord": [
+    3,
+    5,
+    7
+  ],
+  "16:Juggernaut": [
+    2,
+    4,
+    6
+  ],
+  "16:Quickstriker": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "16:Longshot": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "16:Vanquisher": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "16:Caretaker": [
+    1
+  ],
+  "16:Ixtal": [
+    3,
+    5,
+    7
+  ],
+  "16:Slayer": [
+    2,
+    4,
+    6
+  ],
+  "16:Arcanist": [
+    2,
+    4,
+    6
+  ],
+  "16:Emperor": [
+    1
+  ],
+  "16:Star Forger": [
+    1
+  ],
+  "16:Dragonborn": [
+    1
+  ],
+  "16:Gunslinger": [
+    2,
+    4
+  ],
+  "16:HexMech": [
+    1
+  ],
+  "16:Chosen Wolves": [
+    2
+  ],
+  "16:Chainbreaker": [
+    1
+  ],
+  "16:Soulbound": [
+    1
+  ],
+  "16:Piltover": [
+    2,
+    4,
+    6
+  ],
+  "16:Timewinders": [
+    1,
+    2
+  ],
+  "16:Darkin": [
+    1,
+    2,
+    3
+  ],
+  "16:Eternal": [
+    1
+  ],
+  "16:Dark Child": [
+    1
+  ],
+  "16:World Ender": [
+    1
+  ],
+  "16:Assimilator": [
+    1
+  ],
+  "16:Dragonguards": [
+    2
+  ],
+  "16:Disruptor": [
+    2,
+    4
+  ],
+  "16:Void": [
+    2,
+    4,
+    6,
+    9
+  ],
+  "16:Rune Mage": [
+    1
+  ],
+  "16:The Boss": [
+    1
+  ],
+  "16:Glutton": [
+    1
+  ],
+  "16:Invoker": [
+    2,
+    4
+  ],
+  "16:Demacia": [
+    3,
+    5,
+    7,
+    11
+  ],
+  "16:Bilgewater": [
+    3,
+    5,
+    7,
+    10
+  ],
+  "16:Riftscourge": [
+    1
+  ],
+  "16:Targon": [
+    1
+  ],
+  "16:Shurima": [
+    2,
+    3,
+    4
+  ],
+  "16:Blacksmith": [
+    1
+  ],
+  "16:Shadow Isles": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "16:Harvester": [
+    1
+  ],
+  "16:Immortal": [
+    1
+  ],
+  "16:Heroic": [
+    1
+  ],
+  "16:Noxus": [
+    3,
+    5,
+    7,
+    10
+  ],
+  "16:Yordle": [
+    2,
+    4,
+    6,
+    8,
+    10
+  ],
+  "16:Zaun": [
+    3,
+    5,
+    7
+  ],
+  "16:Bruiser": [
+    2,
+    4,
+    6
+  ],
+  "16:Chronokeeper": [
+    1
+  ],
+  "16:Warden": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "16:Ionia": [
+    3,
+    5,
+    7,
+    10
+  ],
+  "16:Defender": [
+    2,
+    4,
+    6
+  ],
+  "16:Sentinels of Light": [
+    2
+  ],
+  "16:Huntress": [
+    1
+  ],
+  "17:Doomer": [
+    1
+  ],
+  "17:Challenger": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "17:Choose Trait": [],
+  "17:Stargazer": [
+    3,
+    5,
+    7,
+    8,
+    9,
+    10
+  ],
+  "17:Replicator": [
+    2,
+    4
+  ],
+  "17:Vanguard": [
+    2,
+    4,
+    6
+  ],
+  "17:Psionic": [
+    2,
+    4
+  ],
+  "17:Eradicator": [
+    1
+  ],
+  "17:Timebreaker": [
+    2,
+    3,
+    4
+  ],
+  "17:Marauder": [
+    2,
+    4,
+    6
+  ],
+  "17:Gun Goddess": [
+    1
+  ],
+  "17:Anima": [
+    3,
+    5
+  ],
+  "17:Fateweaver": [
+    2,
+    4
+  ],
+  "17:Galaxy Hunter": [
+    1
+  ],
+  "17:Bulwark": [
+    1
+  ],
+  "17:Commander": [
+    1
+  ],
+  "17:God-Blessed": [
+    null
+  ],
+  "17:Rogue": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "17:Dark Star": [
+    2,
+    4,
+    6,
+    9
+  ],
+  "17:Primordian": [
+    2,
+    3
+  ],
+  "17:Space Groove": [
+    1,
+    3,
+    5,
+    7,
+    10
+  ],
+  "17:Arbiter": [
+    2,
+    3
+  ],
+  "17:Shepherd": [
+    3,
+    5,
+    7
+  ],
+  "17:Redeemer": [
+    1
+  ],
+  "17:Brawler": [
+    2,
+    4,
+    6
+  ],
+  "17:Bastion": [
+    2,
+    4,
+    6
+  ],
+  "17:Meeple": [
+    3,
+    5,
+    7,
+    10
+  ],
+  "17:Conduit": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "17:Mecha": [
+    3,
+    4,
+    6
+  ],
+  "17:Factory New": [
+    1
+  ],
+  "17:Voyager": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "17:Party Animal": [
+    1
+  ],
+  "17:N.O.V.A.": [
+    2,
+    5
+  ],
+  "17:Oracle": [
+    1
+  ],
+  "17:Sniper": [
+    2,
+    3,
+    4
+  ],
+  "17:Divine Duelist": [
+    1
+  ],
+  "17:Dark Lady": [
+    1
+  ]
+}
